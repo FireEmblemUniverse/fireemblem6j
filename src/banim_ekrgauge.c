@@ -23,7 +23,7 @@ void func_fe6_080435EC(void *_src, void *_dst)
     for (i = 0; i < 11; i++) {
         u32 val = *src == 0xFF ? 0xF : *src;
 
-        CpuFastCopy(Pal_08113224 + BGPAL_OFFSET(val), dst + BGPAL_OFFSET(i), 0x20);
+        CpuFastCopy(Img_EkrGaugeHpBar + BGPAL_OFFSET(val), dst + BGPAL_OFFSET(i), 0x20);
         src++;
     }
 
@@ -71,8 +71,8 @@ void NewEkrGauge(void)
     EkrGauge_ClrInitFlag();
     EkrGauge_Clr323A(gEkrBg0QuakeVec.x, gEkrBg0QuakeVec.y);
 
-    CpuCopy16(gPalEfxHpBarPurple + PAL_OFFSET(gBanimFactionPal[POS_L]), gPal + OBPAL_OFFSET(OBPAL_EFXHPBAR_L), 0x10 * sizeof(u16));
-    CpuCopy16(gPalEfxHpBarPurple + PAL_OFFSET(gBanimFactionPal[POS_R]), gPal + OBPAL_OFFSET(OBPAL_EFXHPBAR_R), 0x10 * sizeof(u16));
+    CpuCopy16(Pal_EkrGaugeHpBar + PAL_OFFSET(gBanimFactionPal[POS_L]), gPal + OBPAL_OFFSET(OBPAL_EFXHPBAR_L), 0x10 * sizeof(u16));
+    CpuCopy16(Pal_EkrGaugeHpBar + PAL_OFFSET(gBanimFactionPal[POS_R]), gPal + OBPAL_OFFSET(OBPAL_EFXHPBAR_R), 0x10 * sizeof(u16));
 
     gEkrGaugeHpBak[0] = -1;
     gEkrGaugeHpBak[1] = -1;

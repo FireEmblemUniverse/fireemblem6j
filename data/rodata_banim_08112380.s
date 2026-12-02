@@ -78,13 +78,16 @@ Img_EkrGaugeNumber: @ 08113024
 Pal_EkrGauge_081131A4: @ 081131A4
 	.incbin "fe6-base.gba", 0x1131A4, (0x113224 - 0x1131A4) @ length: 0080
 
-	.global Pal_08113224
-Pal_08113224: @ 08113224
-	.incbin "fe6-base.gba", 0x113224, (0x113424 - 0x113224) @ length: 0200
+	.global Img_EkrGaugeHpBar
+Img_EkrGaugeHpBar: @ 08113224
+	.incbin "data/banim_ekrgauge/Img_EkrGaugeHpBar.4bpp"
 
-	.global gPalEfxHpBarPurple
-gPalEfxHpBarPurple: @ 08113424
-	.incbin "fe6-base.gba", 0x113424, (0x1134A4 - 0x113424) @ length: 0080
+	.global Pal_EkrGaugeHpBar
+Pal_EkrGaugeHpBar: @ 08113424
+	.incbin "data/banim_ekrgauge/Img_EkrGaugeHpBar.gbapal", 0, 0x20
+	.incbin "data/banim_ekrgauge/Img_EkrGaugeHpBar.gbapal", 0, 0x20
+	.incbin "data/banim_ekrgauge/Img_EkrGaugeHpBar.gbapal", 0, 0x20
+	.incbin "data/banim_ekrgauge/Img_EkrGaugeHpBar.gbapal", 0, 0x20
 
 	.global gPalEfxHpBarGreen
 gPalEfxHpBarGreen: @ 081134A4
