@@ -23,7 +23,7 @@ void func_fe6_080435EC(void *_src, void *_dst)
     for (i = 0; i < 11; i++) {
         u32 val = *src == 0xFF ? 0xF : *src;
 
-        CpuFastCopy(Img_EkrGaugeHpBar + BGPAL_OFFSET(val), dst + BGPAL_OFFSET(i), 0x20);
+        CpuFastCopy(Img_EkrGaugeHpBar + val * 0x10, dst + i * 0x10, 0x20);
         src++;
     }
 
