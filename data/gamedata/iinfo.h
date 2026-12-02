@@ -14,7 +14,7 @@ struct IInfo CONST_DATA IInfoTable[] =
         .encoded_range = 0x11,
         .cost_per_use = 10,
         .required_wexp = WEXP_E,
-        .icon = ICON_ITEM_00,
+        .icon = ICON_ITEM_IRONSWORD,
     },
 
     [IID_IRONBLADE] =
@@ -31,7 +31,7 @@ struct IInfo CONST_DATA IInfoTable[] =
         .encoded_range = 0x11,
         .cost_per_use = 28,
         .required_wexp = WEXP_D,
-        .icon = ICON_ITEM_01,
+        .icon = ICON_ITEM_IRONBLADE,
     },
 
     [IID_STEELSWORD] =
@@ -48,7 +48,7 @@ struct IInfo CONST_DATA IInfoTable[] =
         .encoded_range = 0x11,
         .cost_per_use = 20,
         .required_wexp = WEXP_D,
-        .icon = ICON_ITEM_02,
+        .icon = ICON_ITEM_STEELSWORD,
     },
 
     [IID_SILVERSWORD] =
@@ -65,7 +65,7 @@ struct IInfo CONST_DATA IInfoTable[] =
         .encoded_range = 0x11,
         .cost_per_use = 75,
         .required_wexp = WEXP_A,
-        .icon = ICON_ITEM_03,
+        .icon = ICON_ITEM_SILVERSWORD,
     },
 
     [IID_SLIMSWORD] =
@@ -83,7 +83,7 @@ struct IInfo CONST_DATA IInfoTable[] =
         .encoded_range = 0x11,
         .cost_per_use = 16,
         .required_wexp = WEXP_E,
-        .icon = ICON_ITEM_04,
+        .icon = ICON_ITEM_SLIMSWORD,
     },
 
     [IID_POISONSWORD] =
@@ -99,7 +99,7 @@ struct IInfo CONST_DATA IInfoTable[] =
         .weight = 6,
         .encoded_range = 0x11,
         .required_wexp = WEXP_D,
-        .icon = ICON_ITEM_05,
+        .icon = ICON_ITEM_POISONSWORD,
         .weapon_effect = WEAPON_EFFECT_POISON,
     },
 
@@ -117,7 +117,7 @@ struct IInfo CONST_DATA IInfoTable[] =
         .encoded_range = 0x11,
         .cost_per_use = 100,
         .required_wexp = WEXP_B,
-        .icon = ICON_ITEM_06,
+        .icon = ICON_ITEM_BRAVESWORD,
     },
 
     [IID_LIGHTBRAND] =
@@ -134,7 +134,7 @@ struct IInfo CONST_DATA IInfoTable[] =
         .encoded_range = 0x12,
         .cost_per_use = 50,
         .required_wexp = WEXP_C,
-        .icon = ICON_ITEM_07,
+        .icon = ICON_ITEM_LIGHTBRAND,
     },
 
     [IID_DURANDAL] =
@@ -152,7 +152,7 @@ struct IInfo CONST_DATA IInfoTable[] =
         .weight = 12,
         .encoded_range = 0x11,
         .required_wexp = WEXP_S,
-        .icon = ICON_ITEM_08,
+        .icon = ICON_ITEM_DURANDAL,
     },
 
     [IID_ARMORSLAYER] =
@@ -170,7 +170,7 @@ struct IInfo CONST_DATA IInfoTable[] =
         .encoded_range = 0x11,
         .cost_per_use = 70,
         .required_wexp = WEXP_D,
-        .icon = ICON_ITEM_09,
+        .icon = ICON_ITEM_ARMORSLAYER,
     },
 
     [IID_RAPIER] =
@@ -189,7 +189,7 @@ struct IInfo CONST_DATA IInfoTable[] =
         .encoded_range = 0x11,
         .cost_per_use = 80,
         .required_wexp = WEXP_E,
-        .icon = ICON_ITEM_0A,
+        .icon = ICON_ITEM_RAPIER,
     },
 
     [IID_KILLINGEDGE] =
@@ -207,7 +207,7 @@ struct IInfo CONST_DATA IInfoTable[] =
         .encoded_range = 0x11,
         .cost_per_use = 65,
         .required_wexp = WEXP_C,
-        .icon = ICON_ITEM_0B,
+        .icon = ICON_ITEM_KILLINGEDGE,
     },
 
     [IID_LANCEREAVER] =
@@ -225,7 +225,7 @@ struct IInfo CONST_DATA IInfoTable[] =
         .encoded_range = 0x11,
         .cost_per_use = 120,
         .required_wexp = WEXP_C,
-        .icon = ICON_ITEM_0C,
+        .icon = ICON_ITEM_LANCEREAVER,
     },
 
     [IID_WODAO] =
@@ -243,7 +243,7 @@ struct IInfo CONST_DATA IInfoTable[] =
         .encoded_range = 0x11,
         .cost_per_use = 60,
         .required_wexp = WEXP_D,
-        .icon = ICON_ITEM_0D,
+        .icon = ICON_ITEM_WODAO,
     },
 
     [IID_BINDINGBLADE] =
@@ -261,7 +261,7 @@ struct IInfo CONST_DATA IInfoTable[] =
         .weight = 8,
         .crit = 10,
         .encoded_range = 0x12,
-        .icon = ICON_ITEM_0E,
+        .icon = ICON_ITEM_BINDINGBLADE,
         .item_effect = ITEM_EFFECT_01,
     },
 
@@ -279,7 +279,7 @@ struct IInfo CONST_DATA IInfoTable[] =
         .encoded_range = 0x11,
         .cost_per_use = 8,
         .required_wexp = WEXP_E,
-        .icon = ICON_ITEM_0F,
+        .icon = ICON_ITEM_IRONLANCE,
     },
 
     [IID_STEELLANCE] =
@@ -296,7 +296,7 @@ struct IInfo CONST_DATA IInfoTable[] =
         .encoded_range = 0x11,
         .cost_per_use = 16,
         .required_wexp = WEXP_D,
-        .icon = ICON_ITEM_10,
+        .icon = ICON_ITEM_STEELLANCE,
     },
 
     [IID_SILVERLANCE] =
@@ -313,7 +313,7 @@ struct IInfo CONST_DATA IInfoTable[] =
         .encoded_range = 0x11,
         .cost_per_use = 60,
         .required_wexp = WEXP_A,
-        .icon = ICON_ITEM_11,
+        .icon = ICON_ITEM_SILVERLANCE,
     },
 
     [IID_SLIMLANCE] =
@@ -331,7 +331,7 @@ struct IInfo CONST_DATA IInfoTable[] =
         .encoded_range = 0x11,
         .cost_per_use = 15,
         .required_wexp = WEXP_E,
-        .icon = ICON_ITEM_12,
+        .icon = ICON_ITEM_SLIMLANCE,
     },
 
     [IID_POISONLANCE] =
@@ -347,7 +347,7 @@ struct IInfo CONST_DATA IInfoTable[] =
         .weight = 8,
         .encoded_range = 0x11,
         .required_wexp = WEXP_E,
-        .icon = ICON_ITEM_13,
+        .icon = ICON_ITEM_POISONLANCE,
         .weapon_effect = WEAPON_EFFECT_POISON,
     },
 
@@ -365,7 +365,7 @@ struct IInfo CONST_DATA IInfoTable[] =
         .encoded_range = 0x11,
         .cost_per_use = 80,
         .required_wexp = WEXP_B,
-        .icon = ICON_ITEM_14,
+        .icon = ICON_ITEM_BRAVELANCE,
     },
 
     [IID_JAVELIN] =
@@ -382,7 +382,7 @@ struct IInfo CONST_DATA IInfoTable[] =
         .encoded_range = 0x12,
         .cost_per_use = 20,
         .required_wexp = WEXP_E,
-        .icon = ICON_ITEM_15,
+        .icon = ICON_ITEM_JAVELIN,
     },
 
     [IID_MALTET] =
@@ -400,7 +400,7 @@ struct IInfo CONST_DATA IInfoTable[] =
         .weight = 11,
         .encoded_range = 0x11,
         .required_wexp = WEXP_S,
-        .icon = ICON_ITEM_16,
+        .icon = ICON_ITEM_MALTET,
     },
 
     [IID_HORSESLAYER] =
@@ -418,7 +418,7 @@ struct IInfo CONST_DATA IInfoTable[] =
         .encoded_range = 0x11,
         .cost_per_use = 65,
         .required_wexp = WEXP_D,
-        .icon = ICON_ITEM_17,
+        .icon = ICON_ITEM_HORSESLAYER,
     },
 
     [IID_KILLERLANCE] =
@@ -436,7 +436,7 @@ struct IInfo CONST_DATA IInfoTable[] =
         .encoded_range = 0x11,
         .cost_per_use = 60,
         .required_wexp = WEXP_C,
-        .icon = ICON_ITEM_18,
+        .icon = ICON_ITEM_KILLERLANCE,
     },
 
     [IID_AXEREAVER] =
@@ -454,7 +454,7 @@ struct IInfo CONST_DATA IInfoTable[] =
         .encoded_range = 0x11,
         .cost_per_use = 130,
         .required_wexp = WEXP_C,
-        .icon = ICON_ITEM_19,
+        .icon = ICON_ITEM_AXEREAVER,
     },
 
     [IID_IRONAXE] =
@@ -471,7 +471,7 @@ struct IInfo CONST_DATA IInfoTable[] =
         .encoded_range = 0x11,
         .cost_per_use = 6,
         .required_wexp = WEXP_E,
-        .icon = ICON_ITEM_1A,
+        .icon = ICON_ITEM_IRONAXE,
     },
 
     [IID_STEELAXE] =
@@ -488,7 +488,7 @@ struct IInfo CONST_DATA IInfoTable[] =
         .encoded_range = 0x11,
         .cost_per_use = 12,
         .required_wexp = WEXP_E,
-        .icon = ICON_ITEM_1B,
+        .icon = ICON_ITEM_STEELAXE,
     },
 
     [IID_SILVERAXE] =
@@ -505,7 +505,7 @@ struct IInfo CONST_DATA IInfoTable[] =
         .encoded_range = 0x11,
         .cost_per_use = 50,
         .required_wexp = WEXP_A,
-        .icon = ICON_ITEM_1C,
+        .icon = ICON_ITEM_SILVERAXE,
     },
 
     [IID_POISONAXE] =
@@ -521,7 +521,7 @@ struct IInfo CONST_DATA IInfoTable[] =
         .weight = 10,
         .encoded_range = 0x11,
         .required_wexp = WEXP_D,
-        .icon = ICON_ITEM_1D,
+        .icon = ICON_ITEM_POISONAXE,
         .weapon_effect = WEAPON_EFFECT_POISON,
     },
 
@@ -539,7 +539,7 @@ struct IInfo CONST_DATA IInfoTable[] =
         .encoded_range = 0x11,
         .cost_per_use = 75,
         .required_wexp = WEXP_B,
-        .icon = ICON_ITEM_1E,
+        .icon = ICON_ITEM_BRAVEAXE,
     },
 
     [IID_HANDAXE] =
@@ -556,7 +556,7 @@ struct IInfo CONST_DATA IInfoTable[] =
         .encoded_range = 0x12,
         .cost_per_use = 15,
         .required_wexp = WEXP_E,
-        .icon = ICON_ITEM_1F,
+        .icon = ICON_ITEM_HANDAXE,
     },
 
     [IID_ARMADS] =
@@ -574,7 +574,7 @@ struct IInfo CONST_DATA IInfoTable[] =
         .weight = 13,
         .encoded_range = 0x11,
         .required_wexp = WEXP_S,
-        .icon = ICON_ITEM_20,
+        .icon = ICON_ITEM_ARMADS,
     },
 
     [IID_HAMMER] =
@@ -592,7 +592,7 @@ struct IInfo CONST_DATA IInfoTable[] =
         .encoded_range = 0x11,
         .cost_per_use = 40,
         .required_wexp = WEXP_D,
-        .icon = ICON_ITEM_21,
+        .icon = ICON_ITEM_HAMMER,
     },
 
     [IID_KILLERAXE] =
@@ -610,7 +610,7 @@ struct IInfo CONST_DATA IInfoTable[] =
         .encoded_range = 0x11,
         .cost_per_use = 50,
         .required_wexp = WEXP_C,
-        .icon = ICON_ITEM_22,
+        .icon = ICON_ITEM_KILLERAXE,
     },
 
     [IID_SWORDREAVER] =
@@ -628,7 +628,7 @@ struct IInfo CONST_DATA IInfoTable[] =
         .encoded_range = 0x11,
         .cost_per_use = 140,
         .required_wexp = WEXP_C,
-        .icon = ICON_ITEM_23,
+        .icon = ICON_ITEM_SWORDREAVER,
     },
 
     [IID_DEVILAXE] =
@@ -645,7 +645,7 @@ struct IInfo CONST_DATA IInfoTable[] =
         .encoded_range = 0x11,
         .cost_per_use = 45,
         .required_wexp = WEXP_E,
-        .icon = ICON_ITEM_24,
+        .icon = ICON_ITEM_DEVILAXE,
         .weapon_effect = WEAPON_EFFECT_DEVIL,
     },
 
@@ -664,7 +664,7 @@ struct IInfo CONST_DATA IInfoTable[] =
         .encoded_range = 0x11,
         .cost_per_use = 45,
         .required_wexp = WEXP_D,
-        .icon = ICON_ITEM_25,
+        .icon = ICON_ITEM_HALBERD,
     },
 
     [IID_IRONBOW] =
@@ -682,7 +682,7 @@ struct IInfo CONST_DATA IInfoTable[] =
         .encoded_range = 0x22,
         .cost_per_use = 12,
         .required_wexp = WEXP_E,
-        .icon = ICON_ITEM_26,
+        .icon = ICON_ITEM_IRONBOW,
     },
 
     [IID_STEELBOW] =
@@ -700,7 +700,7 @@ struct IInfo CONST_DATA IInfoTable[] =
         .encoded_range = 0x22,
         .cost_per_use = 24,
         .required_wexp = WEXP_D,
-        .icon = ICON_ITEM_27,
+        .icon = ICON_ITEM_STEELBOW,
     },
 
     [IID_SILVERBOW] =
@@ -718,7 +718,7 @@ struct IInfo CONST_DATA IInfoTable[] =
         .encoded_range = 0x22,
         .cost_per_use = 80,
         .required_wexp = WEXP_A,
-        .icon = ICON_ITEM_28,
+        .icon = ICON_ITEM_SILVERBOW,
     },
 
     [IID_POISONBOW] =
@@ -735,7 +735,7 @@ struct IInfo CONST_DATA IInfoTable[] =
         .weight = 5,
         .encoded_range = 0x22,
         .required_wexp = WEXP_D,
-        .icon = ICON_ITEM_29,
+        .icon = ICON_ITEM_POISONBOW,
     },
 
     [IID_KILLERBOW] =
@@ -754,7 +754,7 @@ struct IInfo CONST_DATA IInfoTable[] =
         .encoded_range = 0x22,
         .cost_per_use = 70,
         .required_wexp = WEXP_C,
-        .icon = ICON_ITEM_2A,
+        .icon = ICON_ITEM_KILLERBOW,
     },
 
     [IID_BRAVEBOW] =
@@ -772,7 +772,7 @@ struct IInfo CONST_DATA IInfoTable[] =
         .encoded_range = 0x22,
         .cost_per_use = 120,
         .required_wexp = WEXP_B,
-        .icon = ICON_ITEM_2B,
+        .icon = ICON_ITEM_BRAVEBOW,
     },
 
     [IID_SHORTBOW] =
@@ -791,7 +791,7 @@ struct IInfo CONST_DATA IInfoTable[] =
         .encoded_range = 0x22,
         .cost_per_use = 80,
         .required_wexp = WEXP_D,
-        .icon = ICON_ITEM_8D,
+        .icon = ICON_ITEM_SHORTBOW,
     },
 
     [IID_LONGBOW] =
@@ -809,7 +809,7 @@ struct IInfo CONST_DATA IInfoTable[] =
         .encoded_range = 0x23,
         .cost_per_use = 100,
         .required_wexp = WEXP_D,
-        .icon = ICON_ITEM_2C,
+        .icon = ICON_ITEM_LONGBOW,
     },
 
     [IID_MULAGIR] =
@@ -827,7 +827,7 @@ struct IInfo CONST_DATA IInfoTable[] =
         .weight = 9,
         .encoded_range = 0x22,
         .required_wexp = WEXP_S,
-        .icon = ICON_ITEM_2D,
+        .icon = ICON_ITEM_MULAGIR,
     },
 
     [IID_BALLISTA] =
@@ -844,7 +844,7 @@ struct IInfo CONST_DATA IInfoTable[] =
         .weight = 20,
         .encoded_range = 0x3A,
         .required_wexp = WEXP_E,
-        .icon = ICON_ITEM_2E,
+        .icon = ICON_ITEM_BALLISTA,
     },
 
     [IID_LONGBALLISTA] =
@@ -861,7 +861,7 @@ struct IInfo CONST_DATA IInfoTable[] =
         .weight = 20,
         .encoded_range = 0x3F,
         .required_wexp = WEXP_E,
-        .icon = ICON_ITEM_2F,
+        .icon = ICON_ITEM_LONGBALLISTA,
     },
 
     [IID_KILLERBALLISTA] =
@@ -879,7 +879,7 @@ struct IInfo CONST_DATA IInfoTable[] =
         .crit = 10,
         .encoded_range = 0x3A,
         .required_wexp = WEXP_E,
-        .icon = ICON_ITEM_30,
+        .icon = ICON_ITEM_KILLERBALLISTA,
     },
 
     [IID_FIRE] =
@@ -896,7 +896,7 @@ struct IInfo CONST_DATA IInfoTable[] =
         .encoded_range = 0x12,
         .cost_per_use = 14,
         .required_wexp = WEXP_E,
-        .icon = ICON_ITEM_31,
+        .icon = ICON_ITEM_FIRE,
     },
 
     [IID_THUNDER] =
@@ -914,7 +914,7 @@ struct IInfo CONST_DATA IInfoTable[] =
         .encoded_range = 0x12,
         .cost_per_use = 20,
         .required_wexp = WEXP_D,
-        .icon = ICON_ITEM_32,
+        .icon = ICON_ITEM_THUNDER,
     },
 
     [IID_FIMBULVETR] =
@@ -931,7 +931,7 @@ struct IInfo CONST_DATA IInfoTable[] =
         .encoded_range = 0x12,
         .cost_per_use = 260,
         .required_wexp = WEXP_A,
-        .icon = ICON_ITEM_33,
+        .icon = ICON_ITEM_FIMBULVETR,
     },
 
     [IID_ELFIRE] =
@@ -948,7 +948,7 @@ struct IInfo CONST_DATA IInfoTable[] =
         .encoded_range = 0x12,
         .cost_per_use = 40,
         .required_wexp = WEXP_C,
-        .icon = ICON_ITEM_34,
+        .icon = ICON_ITEM_ELFIRE,
     },
 
     [IID_AIRCALIBUR] =
@@ -966,7 +966,7 @@ struct IInfo CONST_DATA IInfoTable[] =
         .encoded_range = 0x12,
         .cost_per_use = 55,
         .required_wexp = WEXP_B,
-        .icon = ICON_ITEM_35,
+        .icon = ICON_ITEM_AIRCALIBUR,
     },
 
     [IID_FENRIR] =
@@ -983,7 +983,7 @@ struct IInfo CONST_DATA IInfoTable[] =
         .encoded_range = 0x12,
         .cost_per_use = 600,
         .required_wexp = WEXP_A,
-        .icon = ICON_ITEM_36,
+        .icon = ICON_ITEM_FENRIR,
     },
 
     [IID_BOLTING] =
@@ -1000,7 +1000,7 @@ struct IInfo CONST_DATA IInfoTable[] =
         .encoded_range = 0x3A,
         .cost_per_use = 600,
         .required_wexp = WEXP_A,
-        .icon = ICON_ITEM_37,
+        .icon = ICON_ITEM_BOLTING,
     },
 
     [IID_FORBLAZE] =
@@ -1019,7 +1019,7 @@ struct IInfo CONST_DATA IInfoTable[] =
         .crit = 5,
         .encoded_range = 0x12,
         .required_wexp = WEXP_S,
-        .icon = ICON_ITEM_38,
+        .icon = ICON_ITEM_FORBLAZE,
     },
 
     [IID_LIGHTNING] =
@@ -1036,7 +1036,7 @@ struct IInfo CONST_DATA IInfoTable[] =
         .encoded_range = 0x12,
         .cost_per_use = 18,
         .required_wexp = WEXP_E,
-        .icon = ICON_ITEM_39,
+        .icon = ICON_ITEM_LIGHTNING,
     },
 
     [IID_DIVINE] =
@@ -1053,7 +1053,7 @@ struct IInfo CONST_DATA IInfoTable[] =
         .encoded_range = 0x12,
         .cost_per_use = 50,
         .required_wexp = WEXP_C,
-        .icon = ICON_ITEM_3A,
+        .icon = ICON_ITEM_DIVINE,
     },
 
     [IID_PURGE] =
@@ -1070,7 +1070,7 @@ struct IInfo CONST_DATA IInfoTable[] =
         .encoded_range = 0x3A,
         .cost_per_use = 700,
         .required_wexp = WEXP_A,
-        .icon = ICON_ITEM_3B,
+        .icon = ICON_ITEM_PURGE,
     },
 
     [IID_AUREOLA] =
@@ -1089,7 +1089,7 @@ struct IInfo CONST_DATA IInfoTable[] =
         .crit = 5,
         .encoded_range = 0x12,
         .required_wexp = WEXP_S,
-        .icon = ICON_ITEM_3C,
+        .icon = ICON_ITEM_AUREOLA,
     },
 
     [IID_FLUX] =
@@ -1106,7 +1106,7 @@ struct IInfo CONST_DATA IInfoTable[] =
         .encoded_range = 0x12,
         .cost_per_use = 26,
         .required_wexp = WEXP_D,
-        .icon = ICON_ITEM_3D,
+        .icon = ICON_ITEM_FLUX,
     },
 
     [IID_NOSFERATU] =
@@ -1123,7 +1123,7 @@ struct IInfo CONST_DATA IInfoTable[] =
         .encoded_range = 0x12,
         .cost_per_use = 150,
         .required_wexp = WEXP_C,
-        .icon = ICON_ITEM_3E,
+        .icon = ICON_ITEM_NOSFERATU,
         .weapon_effect = WEAPON_EFFECT_NOSFERATU,
     },
 
@@ -1141,7 +1141,7 @@ struct IInfo CONST_DATA IInfoTable[] =
         .encoded_range = 0x3A,
         .cost_per_use = 800,
         .required_wexp = WEXP_B,
-        .icon = ICON_ITEM_3F,
+        .icon = ICON_ITEM_ECLIPSE,
         .weapon_effect = WEAPON_EFFECT_ECLIPSE,
     },
 
@@ -1161,7 +1161,7 @@ struct IInfo CONST_DATA IInfoTable[] =
         .crit = 5,
         .encoded_range = 0x12,
         .required_wexp = WEXP_S,
-        .icon = ICON_ITEM_40,
+        .icon = ICON_ITEM_APOCALYPSE,
     },
 
     [IID_HEALSTAFF] =
@@ -1178,7 +1178,7 @@ struct IInfo CONST_DATA IInfoTable[] =
         .encoded_range = 0x11,
         .cost_per_use = 20,
         .required_wexp = WEXP_E,
-        .icon = ICON_ITEM_41,
+        .icon = ICON_ITEM_HEALSTAFF,
         .item_effect = ITEM_EFFECT_02,
     },
 
@@ -1196,7 +1196,7 @@ struct IInfo CONST_DATA IInfoTable[] =
         .encoded_range = 0x11,
         .cost_per_use = 50,
         .required_wexp = WEXP_D,
-        .icon = ICON_ITEM_42,
+        .icon = ICON_ITEM_MENDSTAFF,
         .item_effect = ITEM_EFFECT_03,
     },
 
@@ -1214,7 +1214,7 @@ struct IInfo CONST_DATA IInfoTable[] =
         .encoded_range = 0x11,
         .cost_per_use = 150,
         .required_wexp = WEXP_C,
-        .icon = ICON_ITEM_43,
+        .icon = ICON_ITEM_RECOVERSTAFF,
         .item_effect = ITEM_EFFECT_04,
     },
 
@@ -1232,7 +1232,7 @@ struct IInfo CONST_DATA IInfoTable[] =
         .encoded_range = 0x10,
         .cost_per_use = 250,
         .required_wexp = WEXP_B,
-        .icon = ICON_ITEM_44,
+        .icon = ICON_ITEM_PHYSICSTAFF,
         .item_effect = ITEM_EFFECT_05,
     },
 
@@ -1250,7 +1250,7 @@ struct IInfo CONST_DATA IInfoTable[] =
         .encoded_range = 0x10,
         .cost_per_use = 1000,
         .required_wexp = WEXP_A,
-        .icon = ICON_ITEM_45,
+        .icon = ICON_ITEM_FORTIFYSTAFF,
         .item_effect = ITEM_EFFECT_06,
     },
 
@@ -1268,7 +1268,7 @@ struct IInfo CONST_DATA IInfoTable[] =
         .encoded_range = 0x11,
         .cost_per_use = 1500,
         .required_wexp = WEXP_A,
-        .icon = ICON_ITEM_46,
+        .icon = ICON_ITEM_WARPSTAFF,
         .item_effect = ITEM_EFFECT_07,
     },
 
@@ -1286,7 +1286,7 @@ struct IInfo CONST_DATA IInfoTable[] =
         .encoded_range = 0x10,
         .cost_per_use = 600,
         .required_wexp = WEXP_B,
-        .icon = ICON_ITEM_47,
+        .icon = ICON_ITEM_RESCUESTAFF,
         .item_effect = ITEM_EFFECT_08,
     },
 
@@ -1304,7 +1304,7 @@ struct IInfo CONST_DATA IInfoTable[] =
         .encoded_range = 0x11,
         .cost_per_use = 200,
         .required_wexp = WEXP_C,
-        .icon = ICON_ITEM_48,
+        .icon = ICON_ITEM_RESTORESTAFF,
         .item_effect = ITEM_EFFECT_09,
     },
 
@@ -1322,7 +1322,7 @@ struct IInfo CONST_DATA IInfoTable[] =
         .encoded_range = 0x10,
         .cost_per_use = 400,
         .required_wexp = WEXP_B,
-        .icon = ICON_ITEM_49,
+        .icon = ICON_ITEM_SILENCESTAFF,
         .item_effect = ITEM_EFFECT_0A,
     },
 
@@ -1340,7 +1340,7 @@ struct IInfo CONST_DATA IInfoTable[] =
         .encoded_range = 0x10,
         .cost_per_use = 500,
         .required_wexp = WEXP_B,
-        .icon = ICON_ITEM_4A,
+        .icon = ICON_ITEM_SLEEPSTAFF,
         .item_effect = ITEM_EFFECT_0B,
     },
 
@@ -1358,7 +1358,7 @@ struct IInfo CONST_DATA IInfoTable[] =
         .encoded_range = 0x11,
         .cost_per_use = 100,
         .required_wexp = WEXP_D,
-        .icon = ICON_ITEM_4B,
+        .icon = ICON_ITEM_TORCHSTAFF,
         .item_effect = ITEM_EFFECT_0C,
     },
 
@@ -1376,7 +1376,7 @@ struct IInfo CONST_DATA IInfoTable[] =
         .encoded_range = 0x11,
         .cost_per_use = 600,
         .required_wexp = WEXP_C,
-        .icon = ICON_ITEM_4C,
+        .icon = ICON_ITEM_HAMMERNESTAFF,
         .item_effect = ITEM_EFFECT_0D,
     },
 
@@ -1394,7 +1394,7 @@ struct IInfo CONST_DATA IInfoTable[] =
         .encoded_range = 0x10,
         .cost_per_use = 400,
         .required_wexp = WEXP_C,
-        .icon = ICON_ITEM_4D,
+        .icon = ICON_ITEM_WATCHSTAFF,
         .item_effect = ITEM_EFFECT_0E,
     },
 
@@ -1412,7 +1412,7 @@ struct IInfo CONST_DATA IInfoTable[] =
         .encoded_range = 0x10,
         .cost_per_use = 600,
         .required_wexp = WEXP_B,
-        .icon = ICON_ITEM_4E,
+        .icon = ICON_ITEM_BERSERKSTAFF,
         .item_effect = ITEM_EFFECT_0F,
     },
 
@@ -1430,7 +1430,7 @@ struct IInfo CONST_DATA IInfoTable[] =
         .encoded_range = 0x12,
         .cost_per_use = 400,
         .required_wexp = WEXP_D,
-        .icon = ICON_ITEM_4F,
+        .icon = ICON_ITEM_UNLOCKSTAFF,
         .item_effect = ITEM_EFFECT_10,
     },
 
@@ -1448,7 +1448,7 @@ struct IInfo CONST_DATA IInfoTable[] =
         .encoded_range = 0x11,
         .cost_per_use = 150,
         .required_wexp = WEXP_C,
-        .icon = ICON_ITEM_50,
+        .icon = ICON_ITEM_BARRIERSTAFF,
         .item_effect = ITEM_EFFECT_11,
     },
 
@@ -1465,7 +1465,7 @@ struct IInfo CONST_DATA IInfoTable[] =
         .hit = 100,
         .crit = 5,
         .encoded_range = 0x11,
-        .icon = ICON_ITEM_51,
+        .icon = ICON_ITEM_FIRESTONE,
     },
 
     [IID_DIVINESTONE] =
@@ -1483,7 +1483,7 @@ struct IInfo CONST_DATA IInfoTable[] =
         .hit = 100,
         .crit = 15,
         .encoded_range = 0x11,
-        .icon = ICON_ITEM_52,
+        .icon = ICON_ITEM_DIVINESTONE,
     },
 
     [IID_DEMONSTONE] =
@@ -1499,7 +1499,7 @@ struct IInfo CONST_DATA IInfoTable[] =
         .hit = 100,
         .crit = 10,
         .encoded_range = 0x11,
-        .icon = ICON_ITEM_53,
+        .icon = ICON_ITEM_DEMONSTONE,
     },
 
     [IID_SECRETBOOK] =
@@ -1514,7 +1514,7 @@ struct IInfo CONST_DATA IInfoTable[] =
         .uses = 1,
         .encoded_range = 0x11,
         .cost_per_use = 8000,
-        .icon = ICON_ITEM_54,
+        .icon = ICON_ITEM_SECRETBOOK,
         .item_effect = ITEM_EFFECT_12,
     },
 
@@ -1530,7 +1530,7 @@ struct IInfo CONST_DATA IInfoTable[] =
         .uses = 1,
         .encoded_range = 0x11,
         .cost_per_use = 8000,
-        .icon = ICON_ITEM_55,
+        .icon = ICON_ITEM_GODDESSICON,
         .item_effect = ITEM_EFFECT_13,
     },
 
@@ -1546,7 +1546,7 @@ struct IInfo CONST_DATA IInfoTable[] =
         .uses = 1,
         .encoded_range = 0x11,
         .cost_per_use = 8000,
-        .icon = ICON_ITEM_56,
+        .icon = ICON_ITEM_SERAPHROBE,
         .item_effect = ITEM_EFFECT_14,
     },
 
@@ -1562,7 +1562,7 @@ struct IInfo CONST_DATA IInfoTable[] =
         .uses = 1,
         .encoded_range = 0x11,
         .cost_per_use = 8000,
-        .icon = ICON_ITEM_57,
+        .icon = ICON_ITEM_DRACOSHIELD,
         .item_effect = ITEM_EFFECT_15,
     },
 
@@ -1578,7 +1578,7 @@ struct IInfo CONST_DATA IInfoTable[] =
         .uses = 1,
         .encoded_range = 0x11,
         .cost_per_use = 8000,
-        .icon = ICON_ITEM_58,
+        .icon = ICON_ITEM_ENERGYRING,
         .item_effect = ITEM_EFFECT_16,
     },
 
@@ -1594,7 +1594,7 @@ struct IInfo CONST_DATA IInfoTable[] =
         .uses = 1,
         .encoded_range = 0x11,
         .cost_per_use = 8000,
-        .icon = ICON_ITEM_59,
+        .icon = ICON_ITEM_SPEEDWING,
         .item_effect = ITEM_EFFECT_17,
     },
 
@@ -1610,7 +1610,7 @@ struct IInfo CONST_DATA IInfoTable[] =
         .uses = 1,
         .encoded_range = 0x11,
         .cost_per_use = 8000,
-        .icon = ICON_ITEM_5A,
+        .icon = ICON_ITEM_TALISMAN,
         .item_effect = ITEM_EFFECT_18,
     },
 
@@ -1626,7 +1626,7 @@ struct IInfo CONST_DATA IInfoTable[] =
         .uses = 1,
         .encoded_range = 0x11,
         .cost_per_use = 8000,
-        .icon = ICON_ITEM_5B,
+        .icon = ICON_ITEM_BOOTS,
         .item_effect = ITEM_EFFECT_19,
     },
 
@@ -1642,7 +1642,7 @@ struct IInfo CONST_DATA IInfoTable[] =
         .uses = 1,
         .encoded_range = 0x11,
         .cost_per_use = 8000,
-        .icon = ICON_ITEM_5C,
+        .icon = ICON_ITEM_BODYRING,
         .item_effect = ITEM_EFFECT_1A,
     },
 
@@ -1657,7 +1657,7 @@ struct IInfo CONST_DATA IInfoTable[] =
         .uses = 1,
         .encoded_range = 0x11,
         .cost_per_use = 10000,
-        .icon = ICON_ITEM_5D,
+        .icon = ICON_ITEM_HEROCREST,
         .item_effect = ITEM_EFFECT_1B,
     },
 
@@ -1672,7 +1672,7 @@ struct IInfo CONST_DATA IInfoTable[] =
         .uses = 1,
         .encoded_range = 0x11,
         .cost_per_use = 10000,
-        .icon = ICON_ITEM_5E,
+        .icon = ICON_ITEM_KNIGHTCREST,
         .item_effect = ITEM_EFFECT_1C,
     },
 
@@ -1687,7 +1687,7 @@ struct IInfo CONST_DATA IInfoTable[] =
         .uses = 1,
         .encoded_range = 0x11,
         .cost_per_use = 10000,
-        .icon = ICON_ITEM_5F,
+        .icon = ICON_ITEM_ORIONSBOLT,
         .item_effect = ITEM_EFFECT_1D,
     },
 
@@ -1702,7 +1702,7 @@ struct IInfo CONST_DATA IInfoTable[] =
         .uses = 1,
         .encoded_range = 0x11,
         .cost_per_use = 10000,
-        .icon = ICON_ITEM_60,
+        .icon = ICON_ITEM_ELYSIANWHIP,
         .item_effect = ITEM_EFFECT_1E,
     },
 
@@ -1717,7 +1717,7 @@ struct IInfo CONST_DATA IInfoTable[] =
         .uses = 1,
         .encoded_range = 0x11,
         .cost_per_use = 10000,
-        .icon = ICON_ITEM_61,
+        .icon = ICON_ITEM_GUIDINGRING,
         .item_effect = ITEM_EFFECT_1F,
     },
 
@@ -1732,7 +1732,7 @@ struct IInfo CONST_DATA IInfoTable[] =
         .uses = 5,
         .encoded_range = 0x11,
         .cost_per_use = 300,
-        .icon = ICON_ITEM_62,
+        .icon = ICON_ITEM_CHESTKEY,
         .item_effect = ITEM_EFFECT_20,
     },
 
@@ -1747,7 +1747,7 @@ struct IInfo CONST_DATA IInfoTable[] =
         .uses = 1,
         .encoded_range = 0x11,
         .cost_per_use = 50,
-        .icon = ICON_ITEM_63,
+        .icon = ICON_ITEM_DOORKEY,
         .item_effect = ITEM_EFFECT_21,
     },
 
@@ -1762,7 +1762,7 @@ struct IInfo CONST_DATA IInfoTable[] =
         .uses = 1,
         .encoded_range = 0x11,
         .cost_per_use = 50,
-        .icon = ICON_ITEM_64,
+        .icon = ICON_ITEM_BRIDGEKEY,
         .item_effect = ITEM_EFFECT_22,
     },
 
@@ -1777,7 +1777,7 @@ struct IInfo CONST_DATA IInfoTable[] =
         .uses = 30,
         .encoded_range = 0x11,
         .cost_per_use = 80,
-        .icon = ICON_ITEM_65,
+        .icon = ICON_ITEM_LOCKPICK,
         .item_effect = ITEM_EFFECT_23,
     },
 
@@ -1792,7 +1792,7 @@ struct IInfo CONST_DATA IInfoTable[] =
         .uses = 3,
         .encoded_range = 0x11,
         .cost_per_use = 100,
-        .icon = ICON_ITEM_66,
+        .icon = ICON_ITEM_VULNERARY,
         .item_effect = ITEM_EFFECT_24,
     },
 
@@ -1807,7 +1807,7 @@ struct IInfo CONST_DATA IInfoTable[] =
         .uses = 3,
         .encoded_range = 0x11,
         .cost_per_use = 1000,
-        .icon = ICON_ITEM_67,
+        .icon = ICON_ITEM_ELIXIR,
         .item_effect = ITEM_EFFECT_25,
     },
 
@@ -1822,7 +1822,7 @@ struct IInfo CONST_DATA IInfoTable[] =
         .uses = 3,
         .encoded_range = 0x11,
         .cost_per_use = 300,
-        .icon = ICON_ITEM_68,
+        .icon = ICON_ITEM_PUREWATER,
         .item_effect = ITEM_EFFECT_26,
     },
 
@@ -1837,7 +1837,7 @@ struct IInfo CONST_DATA IInfoTable[] =
         .uses = 5,
         .encoded_range = 0x11,
         .cost_per_use = 100,
-        .icon = ICON_ITEM_69,
+        .icon = ICON_ITEM_TORCH,
         .item_effect = ITEM_EFFECT_27,
     },
 
@@ -1852,7 +1852,7 @@ struct IInfo CONST_DATA IInfoTable[] =
         .uses = 3,
         .encoded_range = 0x11,
         .cost_per_use = 150,
-        .icon = ICON_ITEM_6A,
+        .icon = ICON_ITEM_ANTITOXIN,
         .item_effect = ITEM_EFFECT_28,
     },
 
@@ -1867,7 +1867,7 @@ struct IInfo CONST_DATA IInfoTable[] =
         .uses = 1,
         .encoded_range = 0x11,
         .cost_per_use = 4000,
-        .icon = ICON_ITEM_6B,
+        .icon = ICON_ITEM_MEMBERCARD,
     },
 
     [IID_SILVERCARD] =
@@ -1881,7 +1881,7 @@ struct IInfo CONST_DATA IInfoTable[] =
         .uses = 1,
         .encoded_range = 0x11,
         .cost_per_use = 4000,
-        .icon = ICON_ITEM_6C,
+        .icon = ICON_ITEM_SILVERCARD,
     },
 
     [IID_GOLD] =
@@ -1894,7 +1894,7 @@ struct IInfo CONST_DATA IInfoTable[] =
         .attributes = 0,
         .uses = 1,
         .encoded_range = 0x11,
-        .icon = ICON_ITEM_6D,
+        .icon = ICON_ITEM_GOLD,
     },
 
     [IID_DARKBREATH] =
@@ -1908,7 +1908,7 @@ struct IInfo CONST_DATA IInfoTable[] =
         .hit = 100,
         .crit = 10,
         .encoded_range = 0x11,
-        .icon = ICON_ITEM_79,
+        .icon = ICON_ITEM_DARKBREATH,
     },
 
     [IID_ECKESACHS] =
@@ -1923,7 +1923,7 @@ struct IInfo CONST_DATA IInfoTable[] =
         .weight = 15,
         .crit = 5,
         .encoded_range = 0x12,
-        .icon = ICON_ITEM_78,
+        .icon = ICON_ITEM_ECKESACHS,
     },
 
     [IID_STEELBLADE] =
@@ -1940,7 +1940,7 @@ struct IInfo CONST_DATA IInfoTable[] =
         .encoded_range = 0x11,
         .cost_per_use = 50,
         .required_wexp = WEXP_C,
-        .icon = ICON_ITEM_6E,
+        .icon = ICON_ITEM_STEELBLADE,
     },
 
     [IID_SILVERBLADE] =
@@ -1957,7 +1957,7 @@ struct IInfo CONST_DATA IInfoTable[] =
         .encoded_range = 0x11,
         .cost_per_use = 120,
         .required_wexp = WEXP_A,
-        .icon = ICON_ITEM_6F,
+        .icon = ICON_ITEM_SILVERBLADE,
     },
 
     [IID_ALSSWORD] =
@@ -1974,7 +1974,7 @@ struct IInfo CONST_DATA IInfoTable[] =
         .encoded_range = 0x11,
         .cost_per_use = 20,
         .required_wexp = WEXP_D,
-        .icon = ICON_ITEM_84,
+        .icon = ICON_ITEM_ALSSWORD,
     },
 
     [IID_GANTSLANCE] =
@@ -1991,7 +1991,7 @@ struct IInfo CONST_DATA IInfoTable[] =
         .encoded_range = 0x11,
         .cost_per_use = 16,
         .required_wexp = WEXP_D,
-        .icon = ICON_ITEM_85,
+        .icon = ICON_ITEM_GANTSLANCE,
     },
 
     [IID_TINASSTAFF] =
@@ -2008,7 +2008,7 @@ struct IInfo CONST_DATA IInfoTable[] =
         .encoded_range = 0x11,
         .cost_per_use = 60,
         .required_wexp = WEXP_E,
-        .icon = ICON_ITEM_86,
+        .icon = ICON_ITEM_TINASSTAFF,
         .item_effect = ITEM_EFFECT_29,
     },
 
@@ -2025,7 +2025,7 @@ struct IInfo CONST_DATA IInfoTable[] =
         .weight = 5,
         .encoded_range = 0xFF,
         .required_wexp = WEXP_S,
-        .icon = ICON_ITEM_88,
+        .icon = ICON_ITEM_SAINTSSTAFF,
     },
 
     [IID_WYRMSLAYER] =
@@ -2043,7 +2043,7 @@ struct IInfo CONST_DATA IInfoTable[] =
         .encoded_range = 0x11,
         .cost_per_use = 150,
         .required_wexp = WEXP_C,
-        .icon = ICON_ITEM_87,
+        .icon = ICON_ITEM_WYRMSLAYER,
     },
 
     [IID_WHITEGEM] =
@@ -2056,7 +2056,7 @@ struct IInfo CONST_DATA IInfoTable[] =
         .uses = 1,
         .encoded_range = 0x11,
         .cost_per_use = 20000,
-        .icon = ICON_ITEM_8B,
+        .icon = ICON_ITEM_WHITEGEM,
     },
 
     [IID_BLUEGEM] =
@@ -2069,7 +2069,7 @@ struct IInfo CONST_DATA IInfoTable[] =
         .uses = 1,
         .encoded_range = 0x11,
         .cost_per_use = 10000,
-        .icon = ICON_ITEM_8A,
+        .icon = ICON_ITEM_BLUEGEM,
     },
 
     [IID_REDGEM] =
@@ -2082,7 +2082,7 @@ struct IInfo CONST_DATA IInfoTable[] =
         .uses = 1,
         .encoded_range = 0x11,
         .cost_per_use = 6000,
-        .icon = ICON_ITEM_89,
+        .icon = ICON_ITEM_REDGEM,
     },
 
     [IID_DELPHISHIELD] =
@@ -2096,7 +2096,7 @@ struct IInfo CONST_DATA IInfoTable[] =
         .uses = 1,
         .encoded_range = 0x11,
         .cost_per_use = 5000,
-        .icon = ICON_ITEM_8C,
+        .icon = ICON_ITEM_DELPHISHIELD,
     },
 
     [IID_RUNESWORD] =
@@ -2113,7 +2113,7 @@ struct IInfo CONST_DATA IInfoTable[] =
         .encoded_range = 0x12,
         .cost_per_use = 220,
         .required_wexp = WEXP_A,
-        .icon = ICON_ITEM_8E,
+        .icon = ICON_ITEM_RUNESWORD,
         .weapon_effect = WEAPON_EFFECT_NOSFERATU,
     },
 
@@ -2132,7 +2132,7 @@ struct IInfo CONST_DATA IInfoTable[] =
         .encoded_range = 0x12,
         .cost_per_use = 100,
         .required_wexp = WEXP_B,
-        .icon = ICON_ITEM_90,
+        .icon = ICON_ITEM_SPEAR,
     },
 
     [IID_TOMAHAWK] =
@@ -2149,6 +2149,6 @@ struct IInfo CONST_DATA IInfoTable[] =
         .encoded_range = 0x12,
         .cost_per_use = 200,
         .required_wexp = WEXP_A,
-        .icon = ICON_ITEM_8F,
+        .icon = ICON_ITEM_TOMAHAWK,
     },
 };
