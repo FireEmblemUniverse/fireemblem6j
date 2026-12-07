@@ -243,8 +243,15 @@ Tsa_ManimBarrier: @ 082E2440
 
     .global Img_ManimHpBar
 Img_ManimHpBar: @ 082E25D4
-    .incbin "fe6-base.gba", 0x2E25D4, (0x2E278C - 0x2E25D4) @ length: 01B8
+    .incbin "data/mapanim/Img_ManimHpBar.4bpp.lz"
+    .align 2, 0
 
     .global Pal_ManimWindowHpBar
 Pal_ManimWindowHpBar: @ 082E278C
-    .incbin "fe6-base.gba", 0x2E278C, (0x2E28F8 - 0x2E278C) @ length: 016C
+    .incbin "fe6-base.gba", 0x2E278C, 0x20
+
+    @ unused?
+    .global Img_ManimBar2
+Img_ManimBar2: @ 082E25D4
+    .incbin "data/mapanim/Img_ManimBar2.4bpp.lz"
+    .align 2, 0

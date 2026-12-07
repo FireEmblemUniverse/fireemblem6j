@@ -62,37 +62,51 @@ Tsa_08112C84: @ 08112C84
 Pal_08112CD4: @ 08112CD4
 	.incbin "fe6-base.gba", 0x112CD4, (0x112D54 - 0x112CD4) @ length: 0080
 
-	.global Img_EfxSideHitDmgCrit
-Img_EfxSideHitDmgCrit: @ 08112D54
-	.incbin "fe6-base.gba", 0x112D54, (0x112DF4 - 0x112D54) @ length: 00A0
+	.global Img_EkrGaugeChar1
+Img_EkrGaugeChar1: @ 08112D54
+	.incbin "data/banim_ekrgauge/Img_EkrGaugeChar1.4bpp.lz"
 
-	.global Img_EfxArrowWTA
-Img_EfxArrowWTA: @ 08112DF4
-	.incbin "fe6-base.gba", 0x112DF4, (0x113024 - 0x112DF4) @ length: 0230
+	.global Img_EkrGaugeChar2
+Img_EkrGaugeChar2: @ 08112DF4
+	.incbin "data/banim_ekrgauge/Img_EkrGaugeChar2.4bpp.lz"
 
-	.global Img_EkrGaugeNumber
-Img_EkrGaugeNumber: @ 08113024
-	.incbin "fe6-base.gba", 0x113024, (0x1131A4 - 0x113024) @ length: 0180
+	.global Img_EkrGaugeUnusedNum
+Img_EkrGaugeUnusedNum:
+	.incbin "data/banim_ekrgauge/Img_EkrGaugeUnusedNum.4bpp"
 
-	.global Pal_EkrGauge_081131A4
-Pal_EkrGauge_081131A4: @ 081131A4
-	.incbin "fe6-base.gba", 0x1131A4, (0x113224 - 0x1131A4) @ length: 0080
+	.global Img_EkrGaugeNum
+Img_EkrGaugeNum: @ 08113024
+	.incbin "data/banim_ekrgauge/Img_EkrGaugeNum.4bpp"
 
-	.global Pal_08113224
-Pal_08113224: @ 08113224
-	.incbin "fe6-base.gba", 0x113224, (0x113424 - 0x113224) @ length: 0200
+	.global Pal_EkrGaugeChar
+Pal_EkrGaugeChar: @ 081131A4
+	.incbin "data/banim_ekrgauge/Img_EkrGaugeChar1.gbapal", 0, 0x20
+	.incbin "data/banim_ekrgauge/Img_EkrGaugeChar1_Pal2.gbapal", 0, 0x20
+	.incbin "data/banim_ekrgauge/Img_EkrGaugeChar1_Pal3.gbapal", 0, 0x20
+	.incbin "data/banim_ekrgauge/Img_EkrGaugeChar1_Pal4.gbapal", 0, 0x20
 
-	.global gPalEfxHpBarPurple
-gPalEfxHpBarPurple: @ 08113424
-	.incbin "fe6-base.gba", 0x113424, (0x1134A4 - 0x113424) @ length: 0080
+	.global Img_EkrGaugeHpBar
+Img_EkrGaugeHpBar: @ 08113224
+	.incbin "data/banim_ekrgauge/Img_EkrGaugeHpBar.4bpp"
 
-	.global gPalEfxHpBarGreen
-gPalEfxHpBarGreen: @ 081134A4
-	.incbin "fe6-base.gba", 0x1134A4, (0x1134C4 - 0x1134A4) @ length: 0020
+	.global Pal_EkrGaugeHpBar1
+Pal_EkrGaugeHpBar1: @ 08113424
+	.incbin "data/banim_ekrgauge/Img_EkrGaugeHpBar.gbapal", 0, 0x20
+	.incbin "data/banim_ekrgauge/Img_EkrGaugeHpBar.gbapal", 0, 0x20
+	.incbin "data/banim_ekrgauge/Img_EkrGaugeHpBar.gbapal", 0, 0x20
+	.incbin "data/banim_ekrgauge/Img_EkrGaugeHpBar.gbapal", 0, 0x20
 
-	.global Pal_081134C4
-Pal_081134C4: @ 081134C4
-	.incbin "fe6-base.gba", 0x1134C4, (0x113564 - 0x1134C4) @ length: 00A0
+	.global Pal_EkrGaugeHpBar2
+Pal_EkrGaugeHpBar2: @ 081134A4
+	.incbin "data/banim_ekrgauge/Img_EkrGaugeHpBar.gbapal", 0, 0x20
+
+	.global Pal_EkrGaugeHpBar3
+Pal_EkrGaugeHpBar3: @ 081134C4
+	.incbin "data/banim_ekrgauge/Img_EkrGaugeHpBarFlashing.gbapal", 0, 0x20
+	.incbin "data/banim_ekrgauge/Img_EkrGaugeHpBarFlashing.gbapal", 0, 0x20
+	.incbin "data/banim_ekrgauge/Img_EkrGaugeHpBarFlashing.gbapal", 0, 0x20
+	.incbin "data/banim_ekrgauge/Img_EkrGaugeHpBarFlashing.gbapal", 0, 0x20
+	.incbin "data/banim_ekrgauge/Img_EkrGaugeHpBarFlashing.gbapal", 0, 0x20
 
 	.global Pal_BanimUnitFlashing
 Pal_BanimUnitFlashing: @ 08113564

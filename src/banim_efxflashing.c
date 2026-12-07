@@ -141,11 +141,11 @@ void EfxFlashHpBar_Loop(struct ProcEfxFlashing * proc)
 {
     if (GetAnimPosition(proc->anim) == POS_L)
     {
-        CpuCopy16(gPalEfxHpBarGreen, gPal + OBPAL_OFFSET(OBPAL_EFXHPBAR_L), 0x20);
+        CpuCopy16(Pal_EkrGaugeHpBar2, gPal + OBPAL_OFFSET(OBPAL_EFXHPBAR_L), 0x20);
     }
     else
     {
-        CpuCopy16(gPalEfxHpBarGreen, gPal + OBPAL_OFFSET(OBPAL_EFXHPBAR_R), 0x20);
+        CpuCopy16(Pal_EkrGaugeHpBar2, gPal + OBPAL_OFFSET(OBPAL_EFXHPBAR_R), 0x20);
     }
 
     EnablePalSync();
@@ -159,14 +159,14 @@ void EfxFlashHpBar_RestorePal(struct ProcEfxFlashing * proc)
     if (GetAnimPosition(proc->anim) == POS_L)
     {
         CpuCopy16(
-            gPalEfxHpBarPurple + PAL_OFFSET(gBanimFactionPal[POS_L]),
+            Pal_EkrGaugeHpBar1 + PAL_OFFSET(gBanimFactionPal[POS_L]),
             gPal + OBPAL_OFFSET(OBPAL_EFXHPBAR_L),
             0x20);
     }
     else
     {
         CpuCopy16(
-            gPalEfxHpBarPurple + PAL_OFFSET(gBanimFactionPal[POS_R]),
+            Pal_EkrGaugeHpBar1 + PAL_OFFSET(gBanimFactionPal[POS_R]),
             gPal + OBPAL_OFFSET(OBPAL_EFXHPBAR_R),
             0x20);
     }
@@ -209,12 +209,12 @@ void NewEfxHpBarColorChange(struct Anim * anim)
     proc->disabled = false;
 
     EfxSplitColor(
-        gPalEfxHpBarPurple + gBanimFactionPal[POS_L] * 0x10,
+        Pal_EkrGaugeHpBar1 + gBanimFactionPal[POS_L] * 0x10,
         gEfxSplitedColorBufA[0],
         0x10);
 
     EfxSplitColor(
-        Pal_081134C4 + gBanimFactionPal[POS_L] * 0x10,
+        Pal_EkrGaugeHpBar3 + gBanimFactionPal[POS_L] * 0x10,
         gEfxSplitedColorBufB[0],
         0x10);
 
@@ -225,12 +225,12 @@ void NewEfxHpBarColorChange(struct Anim * anim)
         0x10, 5);
 
     EfxSplitColor(
-        gPalEfxHpBarPurple + gBanimFactionPal[POS_R] * 0x10,
+        Pal_EkrGaugeHpBar1 + gBanimFactionPal[POS_R] * 0x10,
         gEfxSplitedColorBufA[1],
         0x10);
 
     EfxSplitColor(
-        Pal_081134C4 + gBanimFactionPal[POS_R] * 0x10,
+        Pal_EkrGaugeHpBar3 + gBanimFactionPal[POS_R] * 0x10,
         gEfxSplitedColorBufB[1],
         0x10);
 
