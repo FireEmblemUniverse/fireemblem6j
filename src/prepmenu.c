@@ -714,10 +714,10 @@ void PrepMenu_InitScreenExt(struct PrepMenuProc *proc)
 	InitTextDb(&gPrepScreenText_PickLeftBar, 9);
 	InitText(&gPrepScreenText_LeftPersonName, 7);
 
-	Decompress(Img_Prep_0831A268, OBJ_VRAM0 + CHR_SIZE * OBCHR_PREPMENU_240);
-	ApplyObPalettes(Pal_Sio_0831AABC, OBPAL_PREPMENU_2, 2);
-	Decompress(Img_Prep_08326930, OBJ_VRAM0 + CHR_SIZE * OBCHR_PREPMENU_380);
-	ApplyObPalettes(Pal_Prep_08326E64, OBPAL_PREPMENU_6, 4);
+	Decompress(Img_PrepMenuObjects, OBJ_VRAM0 + CHR_SIZE * OBCHR_PREPMENU_240);
+	ApplyObPalettes(Pal_PrepMenuObjects, OBPAL_PREPMENU_2, 2);
+	Decompress(Img_PrepGmapObjects, OBJ_VRAM0 + CHR_SIZE * OBCHR_PREPMENU_380);
+	ApplyObPalettes(Pal_PrepGmapObjects, OBPAL_PREPMENU_6, 4);
 	ApplyObPalette(Pal_Prep_08327108, OBPAL_PREPMENU_4);
 
 	for (i = 0; i < 10; i++) {
