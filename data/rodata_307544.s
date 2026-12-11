@@ -54,11 +54,17 @@ Tsa_StatusScreen_ExtraMapInfoBg: @ 08309408
 
 	.global Pal_ChapterTitleBG1
 Pal_ChapterTitleBG1: @ 08309474
-	.incbin "fe6-base.gba", 0x309474, (0x3094F4 - 0x309474) @ length: 0080
+	.incbin "data/chaptertitle/Img_ChapterTitleBG1.gbapal", 0, 0x20
+	.incbin "data/chaptertitle/Img_ChapterTitleBG1_unselected.gbapal", 0, 0x20
+	.incbin "data/chaptertitle/Img_ChapterTitleBG1_hard.gbapal", 0, 0x20
+	.incbin "data/chaptertitle/Img_ChapterTitleBG1_unused.gbapal", 0, 0x20
 
 	.global Pal_ChapterTitleText
 Pal_ChapterTitleText: @ 083094F4
-	.incbin "fe6-base.gba", 0x3094F4, (0x309574 - 0x3094F4) @ length: 0080
+	.incbin "data/chaptertitle/Pal_ChapterTitleText1.gbapal", 0, 0x20
+	.incbin "data/chaptertitle/Pal_ChapterTitleText2.gbapal", 0, 0x20
+	.incbin "data/chaptertitle/Pal_ChapterTitleText3.gbapal", 0, 0x20
+	.incbin "data/chaptertitle/Pal_ChapterTitleText4.gbapal", 0, 0x20
 
 	.global Img_ChapterIntroMotif
 Img_ChapterIntroMotif: @ 08309574
@@ -74,15 +80,19 @@ Pal_ChapterIntroMotif: @ 0830A770
 
 	.global Img_ChapterIntroFog
 Img_ChapterIntroFog: @ 0830A790
-	.incbin "fe6-base.gba", 0x30A790, (0x30C414 - 0x30A790) @ length: 1C84
+	.incbin "data/chaptertitle/Img_ChapterIntroFog.4bpp.lz"
 
 	.global Pal_ChapterIntroFog
 Pal_ChapterIntroFog: @ 0830C414
-	.incbin "fe6-base.gba", 0x30C414, (0x30C804 - 0x30C414) @ length: 03F0
+	.incbin "data/chaptertitle/Img_ChapterIntroFog.gbapal", 0, 0x20
+
+	@ seems a image?
+	.incbin "fe6-base.gba", 0x30C434, (0x30C804 - 0x30C434) @ length: 03F0
 
 	.global Img_ChapterTitleBG1
 Img_ChapterTitleBG1: @ 0830C804
-	.incbin "fe6-base.gba", 0x30C804, (0x30CFE0 - 0x30C804) @ length: 07DC
+	@ .incbin "data/chaptertitle/Img_ChapterTitleBG1.4bpp.lz"
+	.incbin "data/chaptertitle/Img_ChapterTitleBG1_crop.4bpp.lz"
 
 	.global Img_ChapterTitleBG2
 Img_ChapterTitleBG2: @ 0830CFE0
@@ -114,179 +124,179 @@ Tsa_Unk_0830D97C: @ 0830D97C
 
 	.global Img_ChapterTitle_Ch1
 Img_ChapterTitle_Ch1:	@ 0x30D9C0
-	.incbin "fe6-base.gba", 0x30D9C0, 0x30DDBC - 0x30D9C0
+	.incbin "data/chaptertitle/Img_ChapterTitle_Ch1.4bpp.lz"
 
 	.global Img_ChapterTitle_Ch2
 Img_ChapterTitle_Ch2:	@ 0x30DDBC
-	.incbin "fe6-base.gba", 0x30DDBC, 0x30E1DC - 0x30DDBC
+	.incbin "data/chaptertitle/Img_ChapterTitle_Ch2.4bpp.lz"
 
 	.global Img_ChapterTitle_Ch3
 Img_ChapterTitle_Ch3:	@ 0x30E1DC
-	.incbin "fe6-base.gba", 0x30E1DC, 0x30E640 - 0x30E1DC
+	.incbin "data/chaptertitle/Img_ChapterTitle_Ch3.4bpp.lz"
 
 	.global Img_ChapterTitle_Ch4
 Img_ChapterTitle_Ch4:	@ 0x30E640
-	.incbin "fe6-base.gba", 0x30E640, 0x30EA4C - 0x30E640
+	.incbin "data/chaptertitle/Img_ChapterTitle_Ch4.4bpp.lz"
 
 	.global Img_ChapterTitle_Ch5
 Img_ChapterTitle_Ch5:	@ 0x30EA4C
-	.incbin "fe6-base.gba", 0x30EA4C, 0x30EDC8 - 0x30EA4C
+	.incbin "data/chaptertitle/Img_ChapterTitle_Ch5.4bpp.lz"
 
 	.global Img_ChapterTitle_Ch6
 Img_ChapterTitle_Ch6:	@ 0x30EDC8
-	.incbin "fe6-base.gba", 0x30EDC8, 0x30F250 - 0x30EDC8
+	.incbin "data/chaptertitle/Img_ChapterTitle_Ch6.4bpp.lz"
 
 	.global Img_ChapterTitle_Ch7
 Img_ChapterTitle_Ch7:	@ 0x30F250
-	.incbin "fe6-base.gba", 0x30F250, 0x30F6C4 - 0x30F250
+	.incbin "data/chaptertitle/Img_ChapterTitle_Ch7.4bpp.lz"
 
 	.global Img_ChapterTitle_Ch8
 Img_ChapterTitle_Ch8:	@ 0x30F6C4
-	.incbin "fe6-base.gba", 0x30F6C4, 0x30F9B8 - 0x30F6C4
+	.incbin "data/chaptertitle/Img_ChapterTitle_Ch8.4bpp.lz"
 
 	.global Img_ChapterTitle_Ch8X
 Img_ChapterTitle_Ch8X:	@ 0x30F9B8
-	.incbin "fe6-base.gba", 0x30F9B8, 0x30FE60 - 0x30F9B8
+	.incbin "data/chaptertitle/Img_ChapterTitle_Ch8X.4bpp.lz"
 
 	.global Img_ChapterTitle_Ch9
 Img_ChapterTitle_Ch9:	@ 0x30FE60
-	.incbin "fe6-base.gba", 0x30FE60, 0x3102CC - 0x30FE60
+	.incbin "data/chaptertitle/Img_ChapterTitle_Ch9.4bpp.lz"
 
 	.global Img_ChapterTitle_Ch10A
 Img_ChapterTitle_Ch10A:	@ 0x3102CC
-	.incbin "fe6-base.gba", 0x3102CC, 0x3107A8 - 0x3102CC
+	.incbin "data/chaptertitle/Img_ChapterTitle_Ch10A.4bpp.lz"
 
 	.global Img_ChapterTitle_Ch11A
 Img_ChapterTitle_Ch11A:	@ 0x3107A8
-	.incbin "fe6-base.gba", 0x3107A8, 0x310BBC - 0x3107A8
+	.incbin "data/chaptertitle/Img_ChapterTitle_Ch11A.4bpp.lz"
 
 	.global Img_ChapterTitle_Ch10B
 Img_ChapterTitle_Ch10B:	@ 0x310BBC
-	.incbin "fe6-base.gba", 0x310BBC, 0x311094 - 0x310BBC
+	.incbin "data/chaptertitle/Img_ChapterTitle_Ch10B.4bpp.lz"
 
 	.global Img_ChapterTitle_Ch11B
 Img_ChapterTitle_Ch11B:	@ 0x311094
-	.incbin "fe6-base.gba", 0x311094, 0x3114AC - 0x311094
+	.incbin "data/chaptertitle/Img_ChapterTitle_Ch11B.4bpp.lz"
 
 	.global Img_ChapterTitle_Ch12
 Img_ChapterTitle_Ch12:	@ 0x3114AC
-	.incbin "fe6-base.gba", 0x3114AC, 0x311890 - 0x3114AC
+	.incbin "data/chaptertitle/Img_ChapterTitle_Ch12.4bpp.lz"
 
 	.global Img_ChapterTitle_Ch12X
 Img_ChapterTitle_Ch12X:	@ 0x311890
-	.incbin "fe6-base.gba", 0x311890, 0x311D54 - 0x311890
+	.incbin "data/chaptertitle/Img_ChapterTitle_Ch12X.4bpp.lz"
 
 	.global Img_ChapterTitle_Ch13
 Img_ChapterTitle_Ch13:	@ 0x311D54
-	.incbin "fe6-base.gba", 0x311D54, 0x312158 - 0x311D54
+	.incbin "data/chaptertitle/Img_ChapterTitle_Ch13.4bpp.lz"
 
 	.global Img_ChapterTitle_Ch14
 Img_ChapterTitle_Ch14:	@ 0x312158
-	.incbin "fe6-base.gba", 0x312158, 0x3124FC - 0x312158
+	.incbin "data/chaptertitle/Img_ChapterTitle_Ch14.4bpp.lz"
 
 	.global Img_ChapterTitle_Ch14X
 Img_ChapterTitle_Ch14X:	@ 0x3124FC
-	.incbin "fe6-base.gba", 0x3124FC, 0x3129A0 - 0x3124FC
+	.incbin "data/chaptertitle/Img_ChapterTitle_Ch14X.4bpp.lz"
 
 	.global Img_ChapterTitle_Ch15
 Img_ChapterTitle_Ch15:	@ 0x3129A0
-	.incbin "fe6-base.gba", 0x3129A0, 0x312D20 - 0x3129A0
+	.incbin "data/chaptertitle/Img_ChapterTitle_Ch15.4bpp.lz"
 
 	.global Img_ChapterTitle_Ch16
 Img_ChapterTitle_Ch16:	@ 0x312D20
-	.incbin "fe6-base.gba", 0x312D20, 0x313104 - 0x312D20
+	.incbin "data/chaptertitle/Img_ChapterTitle_Ch16.4bpp.lz"
 
 	.global Img_ChapterTitle_Ch16X
 Img_ChapterTitle_Ch16X:	@ 0x313104
-	.incbin "fe6-base.gba", 0x313104, 0x3135C0 - 0x313104
+	.incbin "data/chaptertitle/Img_ChapterTitle_Ch16X.4bpp.lz"
 
 	.global Img_ChapterTitle_Ch17I
 Img_ChapterTitle_Ch17I:	@ 0x3135C0
-	.incbin "fe6-base.gba", 0x3135C0, 0x31394C - 0x3135C0
+	.incbin "data/chaptertitle/Img_ChapterTitle_Ch17I.4bpp.lz"
 
 	.global Img_ChapterTitle_Ch18I
 Img_ChapterTitle_Ch18I:	@ 0x31394C
-	.incbin "fe6-base.gba", 0x31394C, 0x313D38 - 0x31394C
+	.incbin "data/chaptertitle/Img_ChapterTitle_Ch18I.4bpp.lz"
 
 	.global Img_ChapterTitle_Ch19I
 Img_ChapterTitle_Ch19I:	@ 0x313D38
-	.incbin "fe6-base.gba", 0x313D38, 0x3140C8 - 0x313D38
+	.incbin "data/chaptertitle/Img_ChapterTitle_Ch19I.4bpp.lz"
 
 	.global Img_ChapterTitle_Ch20I
 Img_ChapterTitle_Ch20I:	@ 0x3140C8
-	.incbin "fe6-base.gba", 0x3140C8, 0x3144E4 - 0x3140C8
+	.incbin "data/chaptertitle/Img_ChapterTitle_Ch20I.4bpp.lz"
 
 	.global Img_ChapterTitle_Ch20XI
 Img_ChapterTitle_Ch20XI:	@ 0x3144E4
-	.incbin "fe6-base.gba", 0x3144E4, 0x3149C8 - 0x3144E4
+	.incbin "data/chaptertitle/Img_ChapterTitle_Ch20XI.4bpp.lz"
 
 	.global Img_ChapterTitle_Ch17S
 Img_ChapterTitle_Ch17S:	@ 0x3149C8
-	.incbin "fe6-base.gba", 0x3149C8, 0x314E14 - 0x3149C8
+	.incbin "data/chaptertitle/Img_ChapterTitle_Ch17S.4bpp.lz"
 
 	.global Img_ChapterTitle_Ch18S
 Img_ChapterTitle_Ch18S:	@ 0x314E14
-	.incbin "fe6-base.gba", 0x314E14, 0x3151E8 - 0x314E14
+	.incbin "data/chaptertitle/Img_ChapterTitle_Ch18S.4bpp.lz"
 
 	.global Img_ChapterTitle_Ch19S
 Img_ChapterTitle_Ch19S:	@ 0x3151E8
-	.incbin "fe6-base.gba", 0x3151E8, 0x31569C - 0x3151E8
+	.incbin "data/chaptertitle/Img_ChapterTitle_Ch19S.4bpp.lz"
 
 	.global Img_ChapterTitle_Ch20S
 Img_ChapterTitle_Ch20S:	@ 0x31569C
-	.incbin "fe6-base.gba", 0x31569C, 0x315AC0 - 0x31569C
+	.incbin "data/chaptertitle/Img_ChapterTitle_Ch20S.4bpp.lz"
 
 	.global Img_ChapterTitle_Ch20XS
 Img_ChapterTitle_Ch20XS:	@ 0x315AC0
-	.incbin "fe6-base.gba", 0x315AC0, 0x315F88 - 0x315AC0
+	.incbin "data/chaptertitle/Img_ChapterTitle_Ch20XS.4bpp.lz"
 
 	.global Img_ChapterTitle_Ch21
 Img_ChapterTitle_Ch21:	@ 0x315F88
-	.incbin "fe6-base.gba", 0x315F88, 0x316354 - 0x315F88
+	.incbin "data/chaptertitle/Img_ChapterTitle_Ch21.4bpp.lz"
 
 	.global Img_ChapterTitle_Ch21X
 Img_ChapterTitle_Ch21X:	@ 0x316354
-	.incbin "fe6-base.gba", 0x316354, 0x3167EC - 0x316354
+	.incbin "data/chaptertitle/Img_ChapterTitle_Ch21X.4bpp.lz"
 
 	.global Img_ChapterTitle_Ch22
 Img_ChapterTitle_Ch22:	@ 0x3167EC
-	.incbin "fe6-base.gba", 0x3167EC, 0x316C00 - 0x3167EC
+	.incbin "data/chaptertitle/Img_ChapterTitle_Ch22.4bpp.lz"
 
 	.global Img_ChapterTitle_Ch23
 Img_ChapterTitle_Ch23:	@ 0x316C00
-	.incbin "fe6-base.gba", 0x316C00, 0x317014 - 0x316C00
+	.incbin "data/chaptertitle/Img_ChapterTitle_Ch23.4bpp.lz"
 
 	.global Img_ChapterTitle_Ch24
 Img_ChapterTitle_Ch24:	@ 0x317014
-	.incbin "fe6-base.gba", 0x317014, 0x317484 - 0x317014
+	.incbin "data/chaptertitle/Img_ChapterTitle_Ch24.4bpp.lz"
 
 	.global Img_ChapterTitle_Final
 Img_ChapterTitle_Final:	@ 0x317484
-	.incbin "fe6-base.gba", 0x317484, 0x317858 - 0x317484
+	.incbin "data/chaptertitle/Img_ChapterTitle_Final.4bpp.lz"
 
 	.global Img_ChapterTitle_NoData
 Img_ChapterTitle_NoData:	@ 0x317858
-	.incbin "fe6-base.gba", 0x317858, 0x317AA4 - 0x317858
+	.incbin "data/chaptertitle/Img_ChapterTitle_NoData.4bpp.lz"
 
 	.global Img_ChapterTitle_Tutorial
 Img_ChapterTitle_Tutorial:	@ 0x317AA4
-	.incbin "fe6-base.gba", 0x317AA4, 0x317D94 - 0x317AA4
+	.incbin "data/chaptertitle/Img_ChapterTitle_Tutorial.4bpp.lz"
 
 	.global Img_ChapterTitle_Epilogue
 Img_ChapterTitle_Epilogue:	@ 0x317D94
-	.incbin "fe6-base.gba", 0x317D94, 0x318040 - 0x317D94
+	.incbin "data/chaptertitle/Img_ChapterTitle_Epilogue.4bpp.lz"
 
 	.global Img_ChapterTitle_EpilogueStar
 Img_ChapterTitle_EpilogueStar:	@ 0x318040
-	.incbin "fe6-base.gba", 0x318040, 0x31833C - 0x318040
+	.incbin "data/chaptertitle/Img_ChapterTitle_EpilogueStar.4bpp.lz"
 
 	.global Img_ChapterTitle_EpilogueTwoStars
 Img_ChapterTitle_EpilogueTwoStars:	@ 0x31833C
-	.incbin "fe6-base.gba", 0x31833C, 0x318658 - 0x31833C
+	.incbin "data/chaptertitle/Img_ChapterTitle_EpilogueTwoStars.4bpp.lz"
 
 	.global Img_ChapterTitle_TrialMap
 Img_ChapterTitle_TrialMap:	@ 0x318658
-	.incbin "fe6-base.gba", 0x318658, 0x3189B4 - 0x318658
+	.incbin "data/chaptertitle/Img_ChapterTitle_TrialMap.4bpp.lz"
 
 	.global Img_MapUiElements
 Img_MapUiElements: @ 083189B4
