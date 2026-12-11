@@ -20,13 +20,14 @@ Img_Prep_0831A088: @ 0831A088
 Pal_Prep_0831A248: @ 0831A248
 	.incbin "fe6-base.gba", 0x31A248, (0x31A268 - 0x31A248) @ length: 0020
 
-	.global Img_Prep_0831A268
-Img_Prep_0831A268: @ 0831A268
-	.incbin "fe6-base.gba", 0x31A268, (0x31AABC - 0x31A268) @ length: 0854
+	.global Img_PrepMenuObjects
+Img_PrepMenuObjects: @ 0831A268
+	.incbin "data/prep/Img_PrepMenuObjects.4bpp.lz"
 
-	.global Pal_Sio_0831AABC
-Pal_Sio_0831AABC: @ 0831AABC
-	.incbin "fe6-base.gba", 0x31AABC, (0x31AAFC - 0x31AABC) @ length: 0040
+	.global Pal_PrepMenuObjects
+Pal_PrepMenuObjects: @ 0831AABC
+	.incbin "data/prep/Img_PrepMenuObjects.gbapal", 0, 0x20
+	.incbin "data/prep/Img_PrepMenuObjects_pal2.gbapal", 0, 0x20
 
 	.global Pal_PrepGoldPulse
 Pal_PrepGoldPulse: @ 0831AAFC
@@ -96,13 +97,16 @@ Img_PrepWorldMap: @ 08321FA4
 Pal_PrepWorldMap: @ 08326910
 	.incbin "data/prep/Img_PrepWorldMap.gbapal", 0, 0x20
 
-	.global Img_Prep_08326930
-Img_Prep_08326930: @ 08326930
-	.incbin "fe6-base.gba", 0x326930, (0x326E64 - 0x326930) @ length: 0534
+	.global Img_PrepGmapObjects
+Img_PrepGmapObjects: @ 08326930
+	.incbin "data/prep/Img_PrepGmapObjects.4bpp.lz"
 
-	.global Pal_Prep_08326E64
-Pal_Prep_08326E64: @ 08326E64
-	.incbin "fe6-base.gba", 0x326E64, (0x326EE4 - 0x326E64) @ length: 0080
+	.global Pal_PrepGmapObjects
+Pal_PrepGmapObjects: @ 08326E64
+	.incbin "data/prep/Img_PrepGmapObjects.gbapal", 0, 0x20
+	.incbin "data/prep/Img_PrepGmapObjects_pal2.gbapal", 0, 0x20
+	.incbin "data/prep/Img_PrepGmapObjects_pal3.gbapal", 0, 0x20
+	.incbin "data/prep/Img_PrepGmapObjects_pal4.gbapal", 0, 0x20
 
 .short 0xF10 @ ?
 
