@@ -1,50 +1,3 @@
-
-extern u8 const Img_TilesetAnim_085C788C_0[];
-extern u8 const Img_TilesetAnim_085C788C_1[];
-extern u8 const Img_TilesetAnim_085C788C_2[];
-extern u8 const Img_TilesetAnim_085C788C_3[];
-extern u8 const Img_TilesetAnim_085C788C_4[];
-extern u8 const Img_TilesetAnim_085C788C_5[];
-extern u8 const Img_TilesetAnim_085C788C_6[];
-extern u8 const Img_TilesetAnim_085C788C_7[];
-extern u8 const Img_TilesetAnim_085C788C_8[];
-extern u8 const Img_TilesetAnim_085C788C_9[];
-extern u8 const Img_TilesetAnim_085C788C_10[];
-extern u8 const Img_TilesetAnim_085C788C_11[];
-extern u8 const Img_TilesetAnim_085C788C_12[];
-extern u8 const Img_TilesetAnim_085C788C_13[];
-extern u8 const Img_TilesetAnim_085C788C_14[];
-extern u8 const Img_TilesetAnim_085C788C_15[];
-extern u8 const Img_TilesetAnim_085C7914_0[];
-extern u8 const Img_TilesetAnim_085C7914_1[];
-extern u8 const Img_TilesetAnim_085C7914_2[];
-extern u8 const Img_TilesetAnim_085C7914_3[];
-extern u8 const Img_TilesetAnim_085C7914_4[];
-extern u8 const Img_TilesetAnim_085C7914_5[];
-extern u8 const Img_TilesetAnim_085C7914_6[];
-extern u8 const Img_TilesetAnim_085C7914_7[];
-extern u8 const Img_TilesetAnim_085C7914_8[];
-extern u8 const Img_TilesetAnim_085C7914_9[];
-extern u8 const Img_TilesetAnim_085C7914_10[];
-extern u8 const Img_TilesetAnim_085C7914_11[];
-extern u8 const Img_TilesetAnim_085C7914_12[];
-extern u8 const Img_TilesetAnim_085C7914_13[];
-extern u8 const Img_TilesetAnim_085C7914_14[];
-extern u8 const Img_TilesetAnim_085C7914_15[];
-extern u8 const Img_TilesetAnim_085C799C_0[];
-extern u8 const Img_TilesetAnim_085C799C_1[];
-extern u8 const Img_TilesetAnim_085C799C_2[];
-extern u8 const Img_TilesetAnim_085C799C_3[];
-extern u8 const Img_TilesetAnim_085C799C_4[];
-extern u8 const Img_TilesetAnim_085C799C_5[];
-extern u8 const Img_TilesetAnim_085C79D4_0[];
-extern u8 const Img_TilesetAnim_085C79D4_1[];
-extern u8 const Img_TilesetAnim_085C79D4_2[];
-extern u8 const Img_TilesetAnim_085C79D4_3[];
-extern u8 const Img_TilesetAnim_085C79D4_4[];
-extern u8 const Img_TilesetAnim_085C79D4_5[];
-extern u8 const Img_TilesetAnim_085C79D4_6[];
-extern u8 const Img_TilesetAnim_085C79D4_7[];
 extern u16 const Pal_TilesetAnim_085C7A1C_0[];
 extern u16 const Pal_TilesetAnim_085C7A1C_2[];
 extern u16 const Pal_TilesetAnim_085C7A1C_3[];
@@ -86,69 +39,77 @@ extern u16 const Pal_TilesetAnim_085C7B5C_3[];
 extern u16 const Pal_TilesetAnim_085C7B5C_4[];
 extern u16 const Pal_TilesetAnim_085C7B5C_5[];
 
+extern const u8 Img_MapAsset01_Anims[];
+
 struct TsImgAnim CONST_DATA MapAsset01_Anims[] =
 {
-    { 28, 0x1000, Img_TilesetAnim_085C788C_0 },
-    { 28, 0x1000, Img_TilesetAnim_085C788C_1 },
-    { 28, 0x1000, Img_TilesetAnim_085C788C_2 },
-    { 28, 0x1000, Img_TilesetAnim_085C788C_3 },
-    { 28, 0x1000, Img_TilesetAnim_085C788C_4 },
-    { 28, 0x1000, Img_TilesetAnim_085C788C_5 },
-    { 28, 0x1000, Img_TilesetAnim_085C788C_6 },
-    { 28, 0x1000, Img_TilesetAnim_085C788C_7 },
-    { 28, 0x1000, Img_TilesetAnim_085C788C_8 },
-    { 28, 0x1000, Img_TilesetAnim_085C788C_9 },
-    { 28, 0x1000, Img_TilesetAnim_085C788C_10 },
-    { 28, 0x1000, Img_TilesetAnim_085C788C_11 },
-    { 28, 0x1000, Img_TilesetAnim_085C788C_12 },
-    { 28, 0x1000, Img_TilesetAnim_085C788C_13 },
-    { 28, 0x1000, Img_TilesetAnim_085C788C_14 },
-    { 28, 0x1000, Img_TilesetAnim_085C788C_15 },
+    { 28, 0x1000, &Img_MapAsset01_Anims[0x0] },
+    { 28, 0x1000, &Img_MapAsset01_Anims[0x1000] },
+    { 28, 0x1000, &Img_MapAsset01_Anims[0x2000] },
+    { 28, 0x1000, &Img_MapAsset01_Anims[0x3000] },
+    { 28, 0x1000, &Img_MapAsset01_Anims[0x4000] },
+    { 28, 0x1000, &Img_MapAsset01_Anims[0x5000] },
+    { 28, 0x1000, &Img_MapAsset01_Anims[0x6000] },
+    { 28, 0x1000, &Img_MapAsset01_Anims[0x7000] },
+    { 28, 0x1000, &Img_MapAsset01_Anims[0x8000] },
+    { 28, 0x1000, &Img_MapAsset01_Anims[0x9000] },
+    { 28, 0x1000, &Img_MapAsset01_Anims[0xA000] },
+    { 28, 0x1000, &Img_MapAsset01_Anims[0xB000] },
+    { 28, 0x1000, &Img_MapAsset01_Anims[0xC000] },
+    { 28, 0x1000, &Img_MapAsset01_Anims[0xD000] },
+    { 28, 0x1000, &Img_MapAsset01_Anims[0xE000] },
+    { 28, 0x1000, &Img_MapAsset01_Anims[0xF000] },
     {},
 };
+
+extern const u8 Img_MapAsset09_Anims[];
 
 struct TsImgAnim CONST_DATA MapAsset09_ImgAnims[] =
 {
-    { 28, 0x1000, Img_TilesetAnim_085C7914_0 },
-    { 28, 0x1000, Img_TilesetAnim_085C7914_1 },
-    { 28, 0x1000, Img_TilesetAnim_085C7914_2 },
-    { 28, 0x1000, Img_TilesetAnim_085C7914_3 },
-    { 28, 0x1000, Img_TilesetAnim_085C7914_4 },
-    { 28, 0x1000, Img_TilesetAnim_085C7914_5 },
-    { 28, 0x1000, Img_TilesetAnim_085C7914_6 },
-    { 28, 0x1000, Img_TilesetAnim_085C7914_7 },
-    { 28, 0x1000, Img_TilesetAnim_085C7914_8 },
-    { 28, 0x1000, Img_TilesetAnim_085C7914_9 },
-    { 28, 0x1000, Img_TilesetAnim_085C7914_10 },
-    { 28, 0x1000, Img_TilesetAnim_085C7914_11 },
-    { 28, 0x1000, Img_TilesetAnim_085C7914_12 },
-    { 28, 0x1000, Img_TilesetAnim_085C7914_13 },
-    { 28, 0x1000, Img_TilesetAnim_085C7914_14 },
-    { 28, 0x1000, Img_TilesetAnim_085C7914_15 },
+    { 28, 0x1000, &Img_MapAsset09_Anims[0x0] },
+    { 28, 0x1000, &Img_MapAsset09_Anims[0x1000] },
+    { 28, 0x1000, &Img_MapAsset09_Anims[0x2000] },
+    { 28, 0x1000, &Img_MapAsset09_Anims[0x3000] },
+    { 28, 0x1000, &Img_MapAsset09_Anims[0x4000] },
+    { 28, 0x1000, &Img_MapAsset09_Anims[0x5000] },
+    { 28, 0x1000, &Img_MapAsset09_Anims[0x6000] },
+    { 28, 0x1000, &Img_MapAsset09_Anims[0x7000] },
+    { 28, 0x1000, &Img_MapAsset09_Anims[0x8000] },
+    { 28, 0x1000, &Img_MapAsset09_Anims[0x9000] },
+    { 28, 0x1000, &Img_MapAsset09_Anims[0xA000] },
+    { 28, 0x1000, &Img_MapAsset09_Anims[0xB000] },
+    { 28, 0x1000, &Img_MapAsset09_Anims[0xC000] },
+    { 28, 0x1000, &Img_MapAsset09_Anims[0xD000] },
+    { 28, 0x1000, &Img_MapAsset09_Anims[0xE000] },
+    { 28, 0x1000, &Img_MapAsset09_Anims[0xF000] },
     {},
 };
+
+extern const u8 Img_MapAsset11_Anims[];
 
 struct TsImgAnim CONST_DATA MapAsset11_ImgAnims[] =
 {
-    { 10, 0x0800, Img_TilesetAnim_085C799C_0 },
-    {  8, 0x0800, Img_TilesetAnim_085C799C_1 },
-    { 10, 0x0800, Img_TilesetAnim_085C799C_2 },
-    { 11, 0x0800, Img_TilesetAnim_085C799C_3 },
-    {  8, 0x0800, Img_TilesetAnim_085C799C_4 },
-    { 11, 0x0800, Img_TilesetAnim_085C799C_5 },
+    { 10, 0x0800, &Img_MapAsset11_Anims[0x0] },
+    {  8, 0x0800, &Img_MapAsset11_Anims[0x400] },
+    { 10, 0x0800, &Img_MapAsset11_Anims[0x800] },
+    { 11, 0x0800, &Img_MapAsset11_Anims[0xC00] },
+    {  8, 0x0800, &Img_MapAsset11_Anims[0x1000] },
+    { 11, 0x0800, &Img_MapAsset11_Anims[0x1400] },
     {},
 };
 
+extern const u8 Img_MapAsset4C_Anims[];
+
 struct TsImgAnim CONST_DATA MapAsset4c_ImgAnims[] =
 {
-    { 11, 0x0800, Img_TilesetAnim_085C79D4_0 },
-    { 11, 0x0800, Img_TilesetAnim_085C79D4_1 },
-    { 11, 0x0800, Img_TilesetAnim_085C79D4_2 },
-    { 11, 0x0800, Img_TilesetAnim_085C79D4_3 },
-    { 11, 0x0800, Img_TilesetAnim_085C79D4_4 },
-    { 11, 0x0800, Img_TilesetAnim_085C79D4_5 },
-    { 11, 0x0800, Img_TilesetAnim_085C79D4_6 },
-    { 11, 0x0800, Img_TilesetAnim_085C79D4_7 },
+    { 11, 0x0800, &Img_MapAsset4C_Anims[0x0] },
+    { 11, 0x0800, &Img_MapAsset4C_Anims[0x400] },
+    { 11, 0x0800, &Img_MapAsset4C_Anims[0x800] },
+    { 11, 0x0800, &Img_MapAsset4C_Anims[0xC00] },
+    { 11, 0x0800, &Img_MapAsset4C_Anims[0x1000] },
+    { 11, 0x0800, &Img_MapAsset4C_Anims[0x1400] },
+    { 11, 0x0800, &Img_MapAsset4C_Anims[0x1800] },
+    { 11, 0x0800, &Img_MapAsset4C_Anims[0x1C00] },
     {},
 };
 

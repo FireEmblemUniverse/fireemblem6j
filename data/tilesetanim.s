@@ -1,188 +1,23 @@
 	.section .rodata
 
-	.global Img_TilesetAnim_085C788C_0
-Img_TilesetAnim_085C788C_0: @ 082563F4
-	.incbin "fe6-base.gba", 0x2563F4, (0x2573F4 - 0x2563F4) @ length: 1000
+	@ water in plain
+	.global Img_MapAsset01_Anims
+Img_MapAsset01_Anims: @ 082563F4
+	.incbin "data/mapassets/MapAsset01_Anims.4bpp"
 
-	.global Img_TilesetAnim_085C788C_1
-Img_TilesetAnim_085C788C_1: @ 082573F4
-	.incbin "fe6-base.gba", 0x2573F4, (0x2583F4 - 0x2573F4) @ length: 1000
+	@ water in plain, winter
+	.global Img_MapAsset09_Anims
+Img_MapAsset09_Anims: @ 082563F4
+	.incbin "data/mapassets/MapAsset09_Anims.4bpp"
 
-	.global Img_TilesetAnim_085C788C_2
-Img_TilesetAnim_085C788C_2: @ 082583F4
-	.incbin "fe6-base.gba", 0x2583F4, (0x2593F4 - 0x2583F4) @ length: 1000
+	@ fire in bern
+	.global Img_MapAsset11_Anims
+Img_MapAsset11_Anims: @ 082763F4
+	.incbin "data/mapassets/MapAsset11_Anims.4bpp"
 
-	.global Img_TilesetAnim_085C788C_3
-Img_TilesetAnim_085C788C_3: @ 082593F4
-	.incbin "fe6-base.gba", 0x2593F4, (0x25A3F4 - 0x2593F4) @ length: 1000
-
-	.global Img_TilesetAnim_085C788C_4
-Img_TilesetAnim_085C788C_4: @ 0825A3F4
-	.incbin "fe6-base.gba", 0x25A3F4, (0x25B3F4 - 0x25A3F4) @ length: 1000
-
-	.global Img_TilesetAnim_085C788C_5
-Img_TilesetAnim_085C788C_5: @ 0825B3F4
-	.incbin "fe6-base.gba", 0x25B3F4, (0x25C3F4 - 0x25B3F4) @ length: 1000
-
-	.global Img_TilesetAnim_085C788C_6
-Img_TilesetAnim_085C788C_6: @ 0825C3F4
-	.incbin "fe6-base.gba", 0x25C3F4, (0x25D3F4 - 0x25C3F4) @ length: 1000
-
-	.global Img_TilesetAnim_085C788C_7
-Img_TilesetAnim_085C788C_7: @ 0825D3F4
-	.incbin "fe6-base.gba", 0x25D3F4, (0x25E3F4 - 0x25D3F4) @ length: 1000
-
-	.global Img_TilesetAnim_085C788C_8
-Img_TilesetAnim_085C788C_8: @ 0825E3F4
-	.incbin "fe6-base.gba", 0x25E3F4, (0x25F3F4 - 0x25E3F4) @ length: 1000
-
-	.global Img_TilesetAnim_085C788C_9
-Img_TilesetAnim_085C788C_9: @ 0825F3F4
-	.incbin "fe6-base.gba", 0x25F3F4, (0x2603F4 - 0x25F3F4) @ length: 1000
-
-	.global Img_TilesetAnim_085C788C_10
-Img_TilesetAnim_085C788C_10: @ 082603F4
-	.incbin "fe6-base.gba", 0x2603F4, (0x2613F4 - 0x2603F4) @ length: 1000
-
-	.global Img_TilesetAnim_085C788C_11
-Img_TilesetAnim_085C788C_11: @ 082613F4
-	.incbin "fe6-base.gba", 0x2613F4, (0x2623F4 - 0x2613F4) @ length: 1000
-
-	.global Img_TilesetAnim_085C788C_12
-Img_TilesetAnim_085C788C_12: @ 082623F4
-	.incbin "fe6-base.gba", 0x2623F4, (0x2633F4 - 0x2623F4) @ length: 1000
-
-	.global Img_TilesetAnim_085C788C_13
-Img_TilesetAnim_085C788C_13: @ 082633F4
-	.incbin "fe6-base.gba", 0x2633F4, (0x2643F4 - 0x2633F4) @ length: 1000
-
-	.global Img_TilesetAnim_085C788C_14
-Img_TilesetAnim_085C788C_14: @ 082643F4
-	.incbin "fe6-base.gba", 0x2643F4, (0x2653F4 - 0x2643F4) @ length: 1000
-
-	.global Img_TilesetAnim_085C788C_15
-Img_TilesetAnim_085C788C_15: @ 082653F4
-	.incbin "fe6-base.gba", 0x2653F4, (0x2663F4 - 0x2653F4) @ length: 1000
-
-	.global Img_TilesetAnim_085C7914_0
-Img_TilesetAnim_085C7914_0: @ 082663F4
-	.incbin "fe6-base.gba", 0x2663F4, (0x2673F4 - 0x2663F4) @ length: 1000
-
-	.global Img_TilesetAnim_085C7914_1
-Img_TilesetAnim_085C7914_1: @ 082673F4
-	.incbin "fe6-base.gba", 0x2673F4, (0x2683F4 - 0x2673F4) @ length: 1000
-
-	.global Img_TilesetAnim_085C7914_2
-Img_TilesetAnim_085C7914_2: @ 082683F4
-	.incbin "fe6-base.gba", 0x2683F4, (0x2693F4 - 0x2683F4) @ length: 1000
-
-	.global Img_TilesetAnim_085C7914_3
-Img_TilesetAnim_085C7914_3: @ 082693F4
-	.incbin "fe6-base.gba", 0x2693F4, (0x26A3F4 - 0x2693F4) @ length: 1000
-
-	.global Img_TilesetAnim_085C7914_4
-Img_TilesetAnim_085C7914_4: @ 0826A3F4
-	.incbin "fe6-base.gba", 0x26A3F4, (0x26B3F4 - 0x26A3F4) @ length: 1000
-
-	.global Img_TilesetAnim_085C7914_5
-Img_TilesetAnim_085C7914_5: @ 0826B3F4
-	.incbin "fe6-base.gba", 0x26B3F4, (0x26C3F4 - 0x26B3F4) @ length: 1000
-
-	.global Img_TilesetAnim_085C7914_6
-Img_TilesetAnim_085C7914_6: @ 0826C3F4
-	.incbin "fe6-base.gba", 0x26C3F4, (0x26D3F4 - 0x26C3F4) @ length: 1000
-
-	.global Img_TilesetAnim_085C7914_7
-Img_TilesetAnim_085C7914_7: @ 0826D3F4
-	.incbin "fe6-base.gba", 0x26D3F4, (0x26E3F4 - 0x26D3F4) @ length: 1000
-
-	.global Img_TilesetAnim_085C7914_8
-Img_TilesetAnim_085C7914_8: @ 0826E3F4
-	.incbin "fe6-base.gba", 0x26E3F4, (0x26F3F4 - 0x26E3F4) @ length: 1000
-
-	.global Img_TilesetAnim_085C7914_9
-Img_TilesetAnim_085C7914_9: @ 0826F3F4
-	.incbin "fe6-base.gba", 0x26F3F4, (0x2703F4 - 0x26F3F4) @ length: 1000
-
-	.global Img_TilesetAnim_085C7914_10
-Img_TilesetAnim_085C7914_10: @ 082703F4
-	.incbin "fe6-base.gba", 0x2703F4, (0x2713F4 - 0x2703F4) @ length: 1000
-
-	.global Img_TilesetAnim_085C7914_11
-Img_TilesetAnim_085C7914_11: @ 082713F4
-	.incbin "fe6-base.gba", 0x2713F4, (0x2723F4 - 0x2713F4) @ length: 1000
-
-	.global Img_TilesetAnim_085C7914_12
-Img_TilesetAnim_085C7914_12: @ 082723F4
-	.incbin "fe6-base.gba", 0x2723F4, (0x2733F4 - 0x2723F4) @ length: 1000
-
-	.global Img_TilesetAnim_085C7914_13
-Img_TilesetAnim_085C7914_13: @ 082733F4
-	.incbin "fe6-base.gba", 0x2733F4, (0x2743F4 - 0x2733F4) @ length: 1000
-
-	.global Img_TilesetAnim_085C7914_14
-Img_TilesetAnim_085C7914_14: @ 082743F4
-	.incbin "fe6-base.gba", 0x2743F4, (0x2753F4 - 0x2743F4) @ length: 1000
-
-	.global Img_TilesetAnim_085C7914_15
-Img_TilesetAnim_085C7914_15: @ 082753F4
-	.incbin "fe6-base.gba", 0x2753F4, (0x2763F4 - 0x2753F4) @ length: 1000
-
-	.global Img_TilesetAnim_085C799C_0
-Img_TilesetAnim_085C799C_0: @ 082763F4
-	.incbin "fe6-base.gba", 0x2763F4, (0x2767F4 - 0x2763F4) @ length: 0400
-
-	.global Img_TilesetAnim_085C799C_1
-Img_TilesetAnim_085C799C_1: @ 082767F4
-	.incbin "fe6-base.gba", 0x2767F4, (0x276BF4 - 0x2767F4) @ length: 0400
-
-	.global Img_TilesetAnim_085C799C_2
-Img_TilesetAnim_085C799C_2: @ 08276BF4
-	.incbin "fe6-base.gba", 0x276BF4, (0x276FF4 - 0x276BF4) @ length: 0400
-
-	.global Img_TilesetAnim_085C799C_3
-Img_TilesetAnim_085C799C_3: @ 08276FF4
-	.incbin "fe6-base.gba", 0x276FF4, (0x2773F4 - 0x276FF4) @ length: 0400
-
-	.global Img_TilesetAnim_085C799C_4
-Img_TilesetAnim_085C799C_4: @ 082773F4
-	.incbin "fe6-base.gba", 0x2773F4, (0x2777F4 - 0x2773F4) @ length: 0400
-
-	.global Img_TilesetAnim_085C799C_5
-Img_TilesetAnim_085C799C_5: @ 082777F4
-	.incbin "fe6-base.gba", 0x2777F4, (0x277BF4 - 0x2777F4) @ length: 0400
-
-	.global Img_TilesetAnim_085C79D4_0
-Img_TilesetAnim_085C79D4_0: @ 08277BF4
-	.incbin "fe6-base.gba", 0x277BF4, (0x277FF4 - 0x277BF4) @ length: 0400
-
-	.global Img_TilesetAnim_085C79D4_1
-Img_TilesetAnim_085C79D4_1: @ 08277FF4
-	.incbin "fe6-base.gba", 0x277FF4, (0x2783F4 - 0x277FF4) @ length: 0400
-
-	.global Img_TilesetAnim_085C79D4_2
-Img_TilesetAnim_085C79D4_2: @ 082783F4
-	.incbin "fe6-base.gba", 0x2783F4, (0x2787F4 - 0x2783F4) @ length: 0400
-
-	.global Img_TilesetAnim_085C79D4_3
-Img_TilesetAnim_085C79D4_3: @ 082787F4
-	.incbin "fe6-base.gba", 0x2787F4, (0x278BF4 - 0x2787F4) @ length: 0400
-
-	.global Img_TilesetAnim_085C79D4_4
-Img_TilesetAnim_085C79D4_4: @ 08278BF4
-	.incbin "fe6-base.gba", 0x278BF4, (0x278FF4 - 0x278BF4) @ length: 0400
-
-	.global Img_TilesetAnim_085C79D4_5
-Img_TilesetAnim_085C79D4_5: @ 08278FF4
-	.incbin "fe6-base.gba", 0x278FF4, (0x2793F4 - 0x278FF4) @ length: 0400
-
-	.global Img_TilesetAnim_085C79D4_6
-Img_TilesetAnim_085C79D4_6: @ 082793F4
-	.incbin "fe6-base.gba", 0x2793F4, (0x2797F4 - 0x2793F4) @ length: 0400
-
-	.global Img_TilesetAnim_085C79D4_7
-Img_TilesetAnim_085C79D4_7: @ 082797F4
-	.incbin "fe6-base.gba", 0x2797F4, (0x279BF4 - 0x2797F4) @ length: 0400
+	.global Img_MapAsset4C_Anims
+Img_MapAsset4C_Anims: @ 08277BF4
+	.incbin "data/mapassets/MapAsset4C_Anims.4bpp"
 
 	.global Pal_TilesetAnim_085C7A1C_0
 Pal_TilesetAnim_085C7A1C_0: @ 08279BF4
